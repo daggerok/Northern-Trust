@@ -22,7 +22,7 @@
    "Weight": "2.5456",
    "Market Value": "2364350.55",
    "Shares Held": "2300000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "7",
    "Maturity": "Dec 25 2056"
   },
@@ -99,7 +99,7 @@
    "Weight": "1.3318",
    "Market Value": "1236937.5",
    "Shares Held": "1350000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "2.5",
    "Maturity": "Dec 25 2041"
   },
@@ -187,7 +187,7 @@
    "Weight": "1.0904",
    "Market Value": "1012734.38",
    "Shares Held": "1000000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "6.5",
    "Maturity": "Dec 15 2056"
   },
@@ -286,7 +286,7 @@
    "Weight": "0.8962",
    "Market Value": "832359.38",
    "Shares Held": "900000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "3",
    "Maturity": "Dec 25 2041"
   },
@@ -429,7 +429,7 @@
    "Weight": "0.7756",
    "Market Value": "720406.25",
    "Shares Held": "800000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "2",
    "Maturity": "Dec 25 2041"
   },
@@ -594,7 +594,7 @@
    "Weight": "0.659",
    "Market Value": "612117.19",
    "Shares Held": "600000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "7",
    "Maturity": "Dec 15 2056"
   },
@@ -847,7 +847,7 @@
    "Weight": "0.4962",
    "Market Value": "460859.38",
    "Shares Held": "500000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "4.5",
    "Maturity": "Dec 25 2056"
   },
@@ -1188,7 +1188,7 @@
    "Weight": "0.315",
    "Market Value": "292570.31",
    "Shares Held": "300000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "5.5",
    "Maturity": "Dec 25 2056"
   },
@@ -1650,7 +1650,7 @@
    "Weight": "0.1597",
    "Market Value": "148343.75",
    "Shares Held": "200000",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "1.5",
    "Maturity": "Dec 25 2056"
   },
