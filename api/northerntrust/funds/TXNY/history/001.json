@@ -2,7 +2,7 @@
  "ticker": "TXNY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 47,
+ "totalRows": 48,
  "headers": [
   "Date",
   "NAV",
@@ -291,6 +291,12 @@
    "NAV": "51.42",
    "Market Price": "51.43",
    "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "NAV": "51.36",
+   "Market Price": "51.41",
+   "Premium/Discount": "0.05"
   }
  ]
 }
