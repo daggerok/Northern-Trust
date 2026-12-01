@@ -22,7 +22,7 @@
    "Weight": "6.5608",
    "Market Value": "29400654.48",
    "Shares Held": "232086",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -33,7 +33,7 @@
    "Weight": "5.5814",
    "Market Value": "25011715.05",
    "Shares Held": "101943",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -44,7 +44,7 @@
    "Weight": "4.0804",
    "Market Value": "18285083.04",
    "Shares Held": "78396",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -55,7 +55,7 @@
    "Weight": "3.4221",
    "Market Value": "15335381.37",
    "Shares Held": "623643",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -77,7 +77,7 @@
    "Weight": "2.298",
    "Market Value": "10298100.9",
    "Shares Held": "10473",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -88,7 +88,7 @@
    "Weight": "2.2947",
    "Market Value": "10283119.84",
    "Shares Held": "738000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -99,7 +99,7 @@
    "Weight": "2.2337",
    "Market Value": "10009829.7",
    "Shares Held": "153690",
-   "Asset Category": "-",
+   "Asset Category": "Residential REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -110,7 +110,7 @@
    "Weight": "2.1827",
    "Market Value": "9781147.44",
    "Shares Held": "382674",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -121,7 +121,7 @@
    "Weight": "2.1618",
    "Market Value": "9687698.28",
    "Shares Held": "388596",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -143,7 +143,7 @@
    "Weight": "1.8939",
    "Market Value": "8487072",
    "Shares Held": "128592",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -154,7 +154,7 @@
    "Weight": "1.7954",
    "Market Value": "8045626.38",
    "Shares Held": "391134",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -165,7 +165,7 @@
    "Weight": "1.7928",
    "Market Value": "8034171.54",
    "Shares Held": "171597",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -187,7 +187,7 @@
    "Weight": "1.7422",
    "Market Value": "7807311",
    "Shares Held": "42300",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -198,7 +198,7 @@
    "Weight": "1.7088",
    "Market Value": "7657639.5",
    "Shares Held": "49350",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -209,7 +209,7 @@
    "Weight": "1.6285",
    "Market Value": "7297502.58",
    "Shares Held": "331500",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -220,7 +220,7 @@
    "Weight": "1.534",
    "Market Value": "6874342.2",
    "Shares Held": "93060",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -231,7 +231,7 @@
    "Weight": "1.3855",
    "Market Value": "6208855.8",
    "Shares Held": "986500",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -242,7 +242,7 @@
    "Weight": "1.3395",
    "Market Value": "6002687.25",
    "Shares Held": "156933",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -253,7 +253,7 @@
    "Weight": "1.3213",
    "Market Value": "5921007.36",
    "Shares Held": "29892",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -264,7 +264,7 @@
    "Weight": "1.2959",
    "Market Value": "5807355.72",
    "Shares Held": "177378",
-   "Asset Category": "-",
+   "Asset Category": "Residential REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -275,7 +275,7 @@
    "Weight": "1.2794",
    "Market Value": "5733174.21",
    "Shares Held": "127887",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -297,7 +297,7 @@
    "Weight": "1.1466",
    "Market Value": "5138197.92",
    "Shares Held": "52452",
-   "Asset Category": "-",
+   "Asset Category": "Residential REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -308,7 +308,7 @@
    "Weight": "1.1238",
    "Market Value": "5035885.5",
    "Shares Held": "165111",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -319,7 +319,7 @@
    "Weight": "1.1182",
    "Market Value": "5010902.73",
    "Shares Held": "120273",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -330,7 +330,7 @@
    "Weight": "1.081",
    "Market Value": "4844258.64",
    "Shares Held": "48081",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -341,7 +341,7 @@
    "Weight": "1.0636",
    "Market Value": "4766385.15",
    "Shares Held": "126195",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -352,7 +352,7 @@
    "Weight": "1.0424",
    "Market Value": "4671336.96",
    "Shares Held": "540664",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -363,7 +363,7 @@
    "Weight": "1.025",
    "Market Value": "4593211.77",
    "Shares Held": "33981",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -374,7 +374,7 @@
    "Weight": "1.0107",
    "Market Value": "4529036.14",
    "Shares Held": "25662",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -385,7 +385,7 @@
    "Weight": "0.9908",
    "Market Value": "4439950.41",
    "Shares Held": "107583",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -396,7 +396,7 @@
    "Weight": "0.918",
    "Market Value": "4113886.5",
    "Shares Held": "74730",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -407,7 +407,7 @@
    "Weight": "0.9042",
    "Market Value": "4051911.34",
    "Shares Held": "1379685",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -418,7 +418,7 @@
    "Weight": "0.8526",
    "Market Value": "3820722.12",
    "Shares Held": "88689",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -429,7 +429,7 @@
    "Weight": "0.8442",
    "Market Value": "3782889.65",
    "Shares Held": "422577",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -440,7 +440,7 @@
    "Weight": "0.8281",
    "Market Value": "3710957.85",
    "Shares Held": "11139",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -451,7 +451,7 @@
    "Weight": "0.826",
    "Market Value": "3701644.8",
    "Shares Held": "22560",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -462,7 +462,7 @@
    "Weight": "0.8026",
    "Market Value": "3596743.51",
    "Shares Held": "1087533",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -473,7 +473,7 @@
    "Weight": "0.7899",
    "Market Value": "3539684.32",
    "Shares Held": "2239080",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -484,7 +484,7 @@
    "Weight": "0.7407",
    "Market Value": "3319462.96",
    "Shares Held": "161000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -495,7 +495,7 @@
    "Weight": "0.6988",
    "Market Value": "3131471.82",
    "Shares Held": "89394",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -517,7 +517,7 @@
    "Weight": "0.6376",
    "Market Value": "2857314.24",
    "Shares Held": "113928",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -528,7 +528,7 @@
    "Weight": "0.6226",
    "Market Value": "2790229.86",
    "Shares Held": "2220186",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -539,7 +539,7 @@
    "Weight": "0.6216",
    "Market Value": "2785325.28",
    "Shares Held": "93342",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -550,7 +550,7 @@
    "Weight": "0.6094",
    "Market Value": "2731060.02",
    "Shares Held": "84318",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -561,7 +561,7 @@
    "Weight": "0.5983",
    "Market Value": "2681229.65",
    "Shares Held": "732000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -572,7 +572,7 @@
    "Weight": "0.5733",
    "Market Value": "2569083.45",
    "Shares Held": "43287",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -583,7 +583,7 @@
    "Weight": "0.5624",
    "Market Value": "2520030.11",
    "Shares Held": "43710",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -594,7 +594,7 @@
    "Weight": "0.5578",
    "Market Value": "2499569.04",
    "Shares Held": "127464",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -605,7 +605,7 @@
    "Weight": "0.5247",
    "Market Value": "2351238.38",
    "Shares Held": "316200",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -627,7 +627,7 @@
    "Weight": "0.5003",
    "Market Value": "2241912.69",
    "Shares Held": "86997",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -638,7 +638,7 @@
    "Weight": "0.4746",
    "Market Value": "2126824.26",
    "Shares Held": "35673",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -649,7 +649,7 @@
    "Weight": "0.4614",
    "Market Value": "2067599.29",
    "Shares Held": "100100",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -660,7 +660,7 @@
    "Weight": "0.4602",
    "Market Value": "2062339.32",
    "Shares Held": "59502",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -671,7 +671,7 @@
    "Weight": "0.4526",
    "Market Value": "2028006.76",
    "Shares Held": "2427",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -682,7 +682,7 @@
    "Weight": "0.4435",
    "Market Value": "1987269.51",
    "Shares Held": "63309",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -693,7 +693,7 @@
    "Weight": "0.4363",
    "Market Value": "1955297.76",
    "Shares Held": "108147",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -704,7 +704,7 @@
    "Weight": "0.4262",
    "Market Value": "1909788.14",
    "Shares Held": "8460",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -715,7 +715,7 @@
    "Weight": "0.4185",
    "Market Value": "1875378.96",
    "Shares Held": "62181",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -737,7 +737,7 @@
    "Weight": "0.4",
    "Market Value": "1792476.45",
    "Shares Held": "39500",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -748,7 +748,7 @@
    "Weight": "0.3942",
    "Market Value": "1766651.04",
    "Shares Held": "111531",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -759,7 +759,7 @@
    "Weight": "0.3942",
    "Market Value": "1766462.3",
    "Shares Held": "314100",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -770,7 +770,7 @@
    "Weight": "0.3717",
    "Market Value": "1665556.29",
    "Shares Held": "2448",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -781,7 +781,7 @@
    "Weight": "0.3698",
    "Market Value": "1657311.18",
    "Shares Held": "116466",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -803,7 +803,7 @@
    "Weight": "0.3582",
    "Market Value": "1605155.28",
    "Shares Held": "25944",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -814,7 +814,7 @@
    "Weight": "0.3545",
    "Market Value": "1588573",
    "Shares Held": "824286",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -836,7 +836,7 @@
    "Weight": "0.3305",
    "Market Value": "1480858.15",
    "Shares Held": "263000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -858,7 +858,7 @@
    "Weight": "0.3049",
    "Market Value": "1366323.84",
    "Shares Held": "20727",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -869,7 +869,7 @@
    "Weight": "0.3021",
    "Market Value": "1353670.5",
    "Shares Held": "64155",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -880,7 +880,7 @@
    "Weight": "0.2889",
    "Market Value": "1294834.02",
    "Shares Held": "101238",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -891,7 +891,7 @@
    "Weight": "0.2877",
    "Market Value": "1289080.53",
    "Shares Held": "27495",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -902,7 +902,7 @@
    "Weight": "0.2862",
    "Market Value": "1282696.74",
    "Shares Held": "30174",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -913,7 +913,7 @@
    "Weight": "0.2839",
    "Market Value": "1272068.98",
    "Shares Held": "82485",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -924,7 +924,7 @@
    "Weight": "0.2813",
    "Market Value": "1260654.55",
    "Shares Held": "105045",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -935,7 +935,7 @@
    "Weight": "0.2779",
    "Market Value": "1245138.06",
    "Shares Held": "259300",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -946,7 +946,7 @@
    "Weight": "0.2729",
    "Market Value": "1222811.22",
    "Shares Held": "56118",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -957,7 +957,7 @@
    "Weight": "0.2721",
    "Market Value": "1219163.55",
    "Shares Held": "612645",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -968,7 +968,7 @@
    "Weight": "0.271",
    "Market Value": "1214639.07",
    "Shares Held": "57528",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -979,7 +979,7 @@
    "Weight": "0.2703",
    "Market Value": "1211254.32",
    "Shares Held": "972336",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -990,7 +990,7 @@
    "Weight": "0.263",
    "Market Value": "1178638.74",
    "Shares Held": "17907",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1001,7 +1001,7 @@
    "Weight": "0.2629",
    "Market Value": "1177928.14",
    "Shares Held": "735879",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1012,7 +1012,7 @@
    "Weight": "0.2605",
    "Market Value": "1167319.72",
    "Shares Held": "203745",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1023,7 +1023,7 @@
    "Weight": "0.26",
    "Market Value": "1165021.46",
    "Shares Held": "70782",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1034,7 +1034,7 @@
    "Weight": "0.2598",
    "Market Value": "1164125",
    "Shares Held": "1833000",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1056,7 +1056,7 @@
    "Weight": "0.2552",
    "Market Value": "1143609.32",
    "Shares Held": "160740",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1067,7 +1067,7 @@
    "Weight": "0.2551",
    "Market Value": "1143274.32",
    "Shares Held": "287217",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1078,7 +1078,7 @@
    "Weight": "0.2537",
    "Market Value": "1136719.56",
    "Shares Held": "2820",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1089,7 +1089,7 @@
    "Weight": "0.2526",
    "Market Value": "1131969.41",
    "Shares Held": "57528",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1100,7 +1100,7 @@
    "Weight": "0.2508",
    "Market Value": "1123682.58",
    "Shares Held": "89394",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1111,7 +1111,7 @@
    "Weight": "0.2492",
    "Market Value": "1116726.14",
    "Shares Held": "478272",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1122,7 +1122,7 @@
    "Weight": "0.2488",
    "Market Value": "1115146.4",
    "Shares Held": "1269",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1133,7 +1133,7 @@
    "Weight": "0.2479",
    "Market Value": "1110720.84",
    "Shares Held": "1405206",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1144,7 +1144,7 @@
    "Weight": "0.2458",
    "Market Value": "1101426.91",
    "Shares Held": "1012944",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1155,7 +1155,7 @@
    "Weight": "0.2442",
    "Market Value": "1094167.06",
    "Shares Held": "89600",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1166,7 +1166,7 @@
    "Weight": "0.2436",
    "Market Value": "1091583.16",
    "Shares Held": "59925",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1177,7 +1177,7 @@
    "Weight": "0.2428",
    "Market Value": "1088229.68",
    "Shares Held": "38775",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1188,7 +1188,7 @@
    "Weight": "0.2425",
    "Market Value": "1086712.71",
    "Shares Held": "413835",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1199,7 +1199,7 @@
    "Weight": "0.2407",
    "Market Value": "1078730.2",
    "Shares Held": "432588",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1210,7 +1210,7 @@
    "Weight": "0.2385",
    "Market Value": "1068995.85",
    "Shares Held": "13959",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1221,7 +1221,7 @@
    "Weight": "0.2385",
    "Market Value": "1068921",
    "Shares Held": "37506",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1232,7 +1232,7 @@
    "Weight": "0.2372",
    "Market Value": "1063007.91",
    "Shares Held": "62322",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1254,7 +1254,7 @@
    "Weight": "0.2362",
    "Market Value": "1058267.04",
    "Shares Held": "108429",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1265,7 +1265,7 @@
    "Weight": "0.2361",
    "Market Value": "1057918.59",
    "Shares Held": "63732",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1276,7 +1276,7 @@
    "Weight": "0.2355",
    "Market Value": "1055531.64",
    "Shares Held": "22278",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1287,7 +1287,7 @@
    "Weight": "0.2348",
    "Market Value": "1052292.79",
    "Shares Held": "13959",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1298,7 +1298,7 @@
    "Weight": "0.2313",
    "Market Value": "1036626.36",
    "Shares Held": "48081",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1309,7 +1309,7 @@
    "Weight": "0.2309",
    "Market Value": "1034849.83",
    "Shares Held": "96585",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1320,7 +1320,7 @@
    "Weight": "0.2291",
    "Market Value": "1026598.04",
    "Shares Held": "472000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1331,7 +1331,7 @@
    "Weight": "0.2284",
    "Market Value": "1023696.72",
    "Shares Held": "530019",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1342,7 +1342,7 @@
    "Weight": "0.2278",
    "Market Value": "1020947.9",
    "Shares Held": "528000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1353,7 +1353,7 @@
    "Weight": "0.2271",
    "Market Value": "1017785.65",
    "Shares Held": "113787",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1364,7 +1364,7 @@
    "Weight": "0.2269",
    "Market Value": "1016965.54",
    "Shares Held": "2365",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1375,7 +1375,7 @@
    "Weight": "0.2253",
    "Market Value": "1009841.35",
    "Shares Held": "669609",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1386,7 +1386,7 @@
    "Weight": "0.2242",
    "Market Value": "1004637.69",
    "Shares Held": "36942",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1397,7 +1397,7 @@
    "Weight": "0.2234",
    "Market Value": "1000992.72",
    "Shares Held": "1622",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1408,7 +1408,7 @@
    "Weight": "0.2227",
    "Market Value": "997857",
    "Shares Held": "47517",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1419,7 +1419,7 @@
    "Weight": "0.2225",
    "Market Value": "997189.4",
    "Shares Held": "76563",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1430,7 +1430,7 @@
    "Weight": "0.2157",
    "Market Value": "966399.4",
    "Shares Held": "864",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1441,7 +1441,7 @@
    "Weight": "0.2123",
    "Market Value": "951270.6",
    "Shares Held": "3948",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1452,7 +1452,7 @@
    "Weight": "0.2065",
    "Market Value": "925227.9",
    "Shares Held": "97290",
-   "Asset Category": "-",
+   "Asset Category": "Diversified REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1463,7 +1463,7 @@
    "Weight": "0.1916",
    "Market Value": "858586.05",
    "Shares Held": "48300",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1474,7 +1474,7 @@
    "Weight": "0.1857",
    "Market Value": "832265.51",
    "Shares Held": "1089",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1485,7 +1485,7 @@
    "Weight": "0.1789",
    "Market Value": "801516.06",
    "Shares Held": "423705",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1496,7 +1496,7 @@
    "Weight": "0.1738",
    "Market Value": "778813.31",
    "Shares Held": "341925",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1507,7 +1507,7 @@
    "Weight": "0.1667",
    "Market Value": "746962.01",
    "Shares Held": "1071600",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1606,7 +1606,7 @@
    "Weight": "0.0462",
    "Market Value": "207090.77",
    "Shares Held": "141000",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1650,7 +1650,7 @@
    "Weight": "0.0444",
    "Market Value": "199116.12",
    "Shares Held": "15369",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1683,7 +1683,7 @@
    "Weight": "0.0427",
    "Market Value": "191318.29",
    "Shares Held": "34827",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1738,7 +1738,7 @@
    "Weight": "0.0336",
    "Market Value": "150695.65",
    "Shares Held": "2115",
-   "Asset Category": "-",
+   "Asset Category": "Commercial REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1771,7 +1771,7 @@
    "Weight": "0.0287",
    "Market Value": "128526.5",
    "Shares Held": "49",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1848,7 +1848,7 @@
    "Weight": "0.022",
    "Market Value": "98767.68",
    "Shares Held": "1128",
-   "Asset Category": "-",
+   "Asset Category": "Specialized REITs",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -1892,7 +1892,7 @@
    "Weight": "0.0176",
    "Market Value": "78778.71",
    "Shares Held": "450",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },
@@ -2013,7 +2013,7 @@
    "Weight": "0.0002",
    "Market Value": "845.63",
    "Shares Held": "633",
-   "Asset Category": "-",
+   "Asset Category": "Real Estate Development & Operations",
    "Coupon": "0",
    "Maturity": ""
   },

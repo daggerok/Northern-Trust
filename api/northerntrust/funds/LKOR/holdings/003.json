@@ -143,7 +143,7 @@
    "Weight": "0.047",
    "Market Value": "15519",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "4.4",
    "Maturity": "Apr 15 2046"
   },
@@ -407,7 +407,7 @@
    "Weight": "0.0423",
    "Market Value": "13997.27",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "4.125",
    "Maturity": "Jun 15 2051"
   },

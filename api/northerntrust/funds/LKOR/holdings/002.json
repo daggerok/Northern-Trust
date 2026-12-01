@@ -110,7 +110,7 @@
    "Weight": "0.1103",
    "Market Value": "36464",
    "Shares Held": "40000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "5.625",
    "Maturity": "Jul 15 2054"
   },
@@ -1969,7 +1969,7 @@
    "Weight": "0.0606",
    "Market Value": "20020.4",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "7.2",
    "Maturity": "Jan 15 2038"
   },
@@ -1991,7 +1991,7 @@
    "Weight": "0.0604",
    "Market Value": "19971.6",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "5.875",
    "Maturity": "Dec 15 2036"
   },
@@ -2013,7 +2013,7 @@
    "Weight": "0.0603",
    "Market Value": "19941.2",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "5.95",
    "Maturity": "Dec 15 2036"
   },
@@ -2024,7 +2024,7 @@
    "Weight": "0.0599",
    "Market Value": "19810.6",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "6.2",
    "Maturity": "Mar 15 2040"
   },
@@ -2079,7 +2079,7 @@
    "Weight": "0.0595",
    "Market Value": "19663.8",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "5.9",
    "Maturity": "Jan 15 2037"
   },
@@ -2178,7 +2178,7 @@
    "Weight": "0.0574",
    "Market Value": "18960",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "5.3",
    "Maturity": "Jan 15 2037"
   },
@@ -2211,7 +2211,7 @@
    "Weight": "0.0569",
    "Market Value": "18800.8",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "6.2",
    "Maturity": "Jun 08 2056"
   },
@@ -2519,7 +2519,7 @@
    "Weight": "0.0517",
    "Market Value": "17075.81",
    "Shares Held": "20000",
-   "Asset Category": "-",
+   "Asset Category": "Technology Telecomm & Media",
    "Coupon": "5.52",
    "Maturity": "Mar 01 2049"
   },

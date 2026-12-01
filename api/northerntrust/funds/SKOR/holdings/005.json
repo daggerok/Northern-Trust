@@ -1155,7 +1155,7 @@
    "Weight": "0.0139",
    "Market Value": "149082",
    "Shares Held": "150000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "4.693",
    "Maturity": "Feb 13 2028"
   },
@@ -1254,7 +1254,7 @@
    "Weight": "0.0136",
    "Market Value": "146622",
    "Shares Held": "150000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "5.55",
    "Maturity": "May 15 2034"
   },
@@ -1683,7 +1683,7 @@
    "Weight": "0.0093",
    "Market Value": "100434",
    "Shares Held": "100000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "5.75",
    "Maturity": "Dec 13 2027"
   },
@@ -1705,7 +1705,7 @@
    "Weight": "0.0093",
    "Market Value": "99760",
    "Shares Held": "100000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "5.45",
    "Maturity": "Jun 01 2028"
   },
@@ -1793,7 +1793,7 @@
    "Weight": "0.0091",
    "Market Value": "97396",
    "Shares Held": "100000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "6.15",
    "Maturity": "Jun 16 2031"
   },
@@ -2662,7 +2662,7 @@
    "Weight": "0.0047",
    "Market Value": "50934.5",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Industrial",
    "Coupon": "6.55",
    "Maturity": "Nov 15 2036"
   },
@@ -2695,7 +2695,7 @@
    "Weight": "0.0047",
    "Market Value": "50259.5",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Energy",
    "Coupon": "5.75",
    "Maturity": "Sep 15 2033"
   },
@@ -2706,7 +2706,7 @@
    "Weight": "0.0047",
    "Market Value": "50174",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Industrial",
    "Coupon": "5.7",
    "Maturity": "Dec 01 2033"
   },
@@ -2739,7 +2739,7 @@
    "Weight": "0.0047",
    "Market Value": "50010.5",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "4.8",
    "Maturity": "Jun 01 2029"
   },

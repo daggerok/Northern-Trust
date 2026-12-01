@@ -2200,7 +2200,7 @@
    "Weight": "0",
    "Market Value": "0.05",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "4",
    "Maturity": "Feb 20 2048"
   },
@@ -2222,7 +2222,7 @@
    "Weight": "0",
    "Market Value": "0.03",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "2.5",
    "Maturity": "Oct 20 2050"
   },
@@ -2233,7 +2233,7 @@
    "Weight": "0",
    "Market Value": "0.03",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "3",
    "Maturity": "Nov 20 2049"
   },
@@ -2244,7 +2244,7 @@
    "Weight": "0",
    "Market Value": "0.03",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "4.5",
    "Maturity": "Oct 20 2044"
   },
@@ -2277,7 +2277,7 @@
    "Weight": "0",
    "Market Value": "0.02",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "2",
    "Maturity": "Feb 20 2052"
   },
@@ -2310,7 +2310,7 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "0",
-   "Asset Category": "Mortgage Backed",
+   "Asset Category": "-",
    "Coupon": "4",
    "Maturity": "Dec 20 2051"
   }
