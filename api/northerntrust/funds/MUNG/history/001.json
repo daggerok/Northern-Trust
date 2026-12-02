@@ -2,7 +2,7 @@
  "ticker": "MUNG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 67,
+ "totalRows": 68,
  "headers": [
   "Date",
   "NAV",
@@ -411,6 +411,12 @@
    "NAV": "99.57",
    "Market Price": "99.56",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "98.94",
+   "Market Price": "98.85",
+   "Premium/Discount": "-0.09"
   }
  ]
 }

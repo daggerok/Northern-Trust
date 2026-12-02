@@ -2,7 +2,7 @@
  "ticker": "TIPB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 323,
+ "totalRows": 324,
  "headers": [
   "Date",
   "NAV",
@@ -1947,6 +1947,12 @@
    "NAV": "96.61",
    "Market Price": "96.65",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "95.58",
+   "Market Price": "95.62",
+   "Premium/Discount": "0.05"
   }
  ]
 }
