@@ -297,7 +297,7 @@
    "Weight": "0.6737",
    "Market Value": "10285832.07",
    "Shares Held": "10281000",
-   "Asset Category": "-",
+   "Asset Category": "Corporate",
    "Coupon": "5.628",
    "Maturity": "Dec 08 2028"
   },
@@ -1859,7 +1859,7 @@
    "Weight": "0.2583",
    "Market Value": "3943895.4",
    "Shares Held": "3945000",
-   "Asset Category": "-",
+   "Asset Category": "Corporate",
    "Coupon": "5.85",
    "Maturity": "Dec 10 2029"
   },
