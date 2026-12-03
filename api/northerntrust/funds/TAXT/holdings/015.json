@@ -1,0 +1,85 @@
+{
+ "ticker": "TAXT",
+ "page": 15,
+ "pageSize": 250,
+ "totalRows": 3506,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category",
+  "Coupon",
+  "Maturity"
+ ],
+ "rows": [
+  {
+   "Name": "DISTRICT COLUMBIA UNIV REV REF REV BDS 2017",
+   "Ticker": "-",
+   "Identifier": "25484JDB3",
+   "Weight": "0.0025",
+   "Market Value": "5006.45",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Apr 01 2035"
+  },
+  {
+   "Name": "PENNSYLVANIA ST HIGHER EDL FACS AUTH REV SYS BDS",
+   "Ticker": "-",
+   "Identifier": "70917TXW6",
+   "Weight": "0.0025",
+   "Market Value": "4999.83",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "3",
+   "Maturity": "Jun 15 2045"
+  },
+  {
+   "Name": "NEW YORK ST DORM AUTH SALES TAX REV ST SUPPORTED",
+   "Ticker": "-",
+   "Identifier": "64990AUE3",
+   "Weight": "0.0025",
+   "Market Value": "4970.43",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Mar 15 2050"
+  },
+  {
+   "Name": "FLORIDA ST TPK AUTH TPK REV DEPT TRANSN BDS 2025C",
+   "Ticker": "-",
+   "Identifier": "343137YX7",
+   "Weight": "0.0024",
+   "Market Value": "4948.42",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Jul 01 2055"
+  },
+  {
+   "Name": "SOUTH CAROLINA ST PUB SVC AUTH REV OBLIGS A",
+   "Ticker": "-",
+   "Identifier": "837151K32",
+   "Weight": "0.0023",
+   "Market Value": "4711.54",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Dec 01 2055"
+  },
+  {
+   "Name": "SALADO TEX INDPT SCH DIST UNLTD TAX BLDG BDS 2024",
+   "Ticker": "-",
+   "Identifier": "793810NS7",
+   "Weight": "0.0021",
+   "Market Value": "4327.91",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "4.25",
+   "Maturity": "Feb 15 2054"
+  }
+ ]
+}

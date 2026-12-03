@@ -2,7 +2,7 @@
  "ticker": "TDTF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3820,
+ "totalRows": 3821,
  "headers": [
   "Date",
   "NAV",
@@ -4929,6 +4929,12 @@
    "NAV": "22.66",
    "Market Price": "22.66",
    "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "22.61",
+   "Market Price": "22.62",
+   "Premium/Discount": "0.01"
   }
  ]
 }

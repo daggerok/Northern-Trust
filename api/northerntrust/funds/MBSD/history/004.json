@@ -2,7 +2,7 @@
  "ticker": "MBSD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3079,
+ "totalRows": 3080,
  "headers": [
   "Date",
   "NAV",
@@ -483,6 +483,12 @@
    "NAV": "19.91",
    "Market Price": "19.93",
    "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "19.89",
+   "Market Price": "19.9",
+   "Premium/Discount": "0"
   }
  ]
 }
