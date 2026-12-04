@@ -2,7 +2,7 @@
  "ticker": "FEUS",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1306,
+ "totalRows": 1307,
  "headers": [
   "Date",
   "NAV",
@@ -1845,6 +1845,12 @@
    "NAV": "80.42",
    "Market Price": "80.47",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "80.31",
+   "Market Price": "80.3",
+   "Premium/Discount": "0"
   }
  ]
 }

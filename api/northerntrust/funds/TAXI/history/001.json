@@ -2,7 +2,7 @@
  "ticker": "TAXI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 325,
+ "totalRows": 326,
  "headers": [
   "Date",
   "NAV",
@@ -1959,6 +1959,12 @@
    "NAV": "50.52",
    "Market Price": "50.6",
    "Premium/Discount": "0.08"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "50.53",
+   "Market Price": "50.56",
+   "Premium/Discount": "0.02"
   }
  ]
 }

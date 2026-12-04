@@ -2,7 +2,7 @@
  "ticker": "IQDF",
  "page": 2,
  "pageSize": 250,
- "totalRows": 253,
+ "totalRows": 251,
  "headers": [
   "Name",
   "Ticker",
@@ -16,33 +16,11 @@
  ],
  "rows": [
   {
-   "Name": "HONG KONG DOLLARS",
-   "Ticker": "-",
-   "Identifier": "-",
-   "Weight": "-0.1635",
-   "Market Value": "-1835551.7",
-   "Shares Held": "-1835552",
-   "Asset Category": "Cash/and or Derivatives",
-   "Coupon": "0",
-   "Maturity": ""
-  },
-  {
    "Name": "U.S. DOLLAR",
    "Ticker": "-",
    "Identifier": "-",
-   "Weight": "-0.1713",
-   "Market Value": "-1922522",
-   "Shares Held": "-1630364",
-   "Asset Category": "Cash/and or Derivatives",
-   "Coupon": "0",
-   "Maturity": ""
-  },
-  {
-   "Name": "U.S. DOLLAR",
-   "Ticker": "-",
-   "Identifier": "-",
-   "Weight": "-0.2761",
-   "Market Value": "-3099008.12",
+   "Weight": "-0.2746",
+   "Market Value": "-3091031.32",
    "Shares Held": "-4407000",
    "Asset Category": "Cash/and or Derivatives",
    "Coupon": "0",
