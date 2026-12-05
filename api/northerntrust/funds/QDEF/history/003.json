@@ -2,7 +2,7 @@
  "ticker": "QDEF",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3510,
+ "totalRows": 3511,
  "headers": [
   "Date",
   "NAV",

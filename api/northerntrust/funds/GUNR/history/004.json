@@ -2,7 +2,7 @@
  "ticker": "GUNR",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3822,
+ "totalRows": 3823,
  "headers": [
   "Date",
   "NAV",
@@ -4941,6 +4941,12 @@
    "NAV": "50.99",
    "Market Price": "50.95",
    "Premium/Discount": "-0.04"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "50.99",
+   "Market Price": "50.99",
+   "Premium/Discount": "0"
   }
  ]
 }

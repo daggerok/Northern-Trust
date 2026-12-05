@@ -2,7 +2,7 @@
  "ticker": "ESG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 251,
+ "totalRows": 252,
  "headers": [
   "Name",
   "Ticker",
@@ -15,6 +15,17 @@
   "Maturity"
  ],
  "rows": [
+  {
+   "Name": "DS SMITH PLC ADR USD",
+   "Ticker": "-",
+   "Identifier": "23335X204",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "582",
+   "Asset Category": "Materials",
+   "Coupon": "0",
+   "Maturity": ""
+  },
   {
    "Name": "TPG INC RIGHT USD",
    "Ticker": "-",

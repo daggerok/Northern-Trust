@@ -2,7 +2,7 @@
  "ticker": "HYGV",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2107,
+ "totalRows": 2108,
  "headers": [
   "Date",
   "NAV",
@@ -648,6 +648,12 @@
   },
   {
    "Date": "Dec 03 2026",
+   "NAV": "37.8",
+   "Market Price": "37.86",
+   "Premium/Discount": "0.06"
+  },
+  {
+   "Date": "Dec 04 2026",
    "NAV": "37.8",
    "Market Price": "37.86",
    "Premium/Discount": "0.06"

@@ -31,45 +31,45 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$273.27",
-  "value": 273.27,
-  "asOfDate": "Dec 03 2026"
+  "display": "$270.69",
+  "value": 270.69,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$273.14",
-  "value": 273.14,
-  "asOfDate": "Dec 03 2026"
+  "display": "$270.73",
+  "value": 270.73,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "-0.05%",
-  "value": -0.0466
+  "display": "0.02%",
+  "value": 0.0166
  },
  "aum": {
-  "display": "$2,145.15 M",
-  "value": 2145149146.72,
-  "asOfDate": "Dec 03 2026",
+  "display": "$2,124.88 M",
+  "value": 2124877545.31,
+  "asOfDate": "Dec 04 2026",
   "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
  },
  "yields": {
-  "dividendYield": 1.09,
-  "dividendYieldText": "1.09%",
+  "dividendYield": 1.1,
+  "dividendYieldText": "1.10%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month dividend yield (official Northern Trust full-data CSV), as of Dec 03 2026",
+  "dividendYieldKind": "12-month dividend yield (official Northern Trust full-data CSV), as of Dec 04 2026",
   "distributionRate": null,
   "secYield": 1.06,
   "secYieldText": "1.06%",
-  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 03 2026",
+  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 04 2026",
   "unsubsidizedSecYield": 1.06
  },
  "returns": {
   "derivedFrom": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "priceReturnsAsOf": "Dec 03 2026",
+   "priceReturnsAsOf": "Dec 04 2026",
    "mo1": 0.62,
    "mo1Text": "0.62%",
-   "qtd": -1.66,
-   "qtdText": "-1.66%",
+   "qtd": -2.59,
+   "qtdText": "-2.59%",
    "ytd": 13,
    "ytdText": "13.00%",
    "yr1": 14.44,
@@ -308,9 +308,9 @@
    "holdings/008.json"
   ],
   "pageSize": 250,
-  "totalRows": 1893,
-  "asOfDate": "2026-12-03",
-  "asOf": "Dec 03 2026",
+  "totalRows": 1894,
+  "asOfDate": "2026-12-04",
+  "asOf": "Dec 04 2026",
   "source": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)"
  },
  "history": {
@@ -321,8 +321,8 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3822,
-  "asOf": "Dec 03 2026",
+  "totalRows": 3823,
+  "asOf": "Dec 04 2026",
   "source": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -335,8 +335,8 @@
   "cagr5y": 10.77,
   "cagr10y": 13.89,
   "siAnn": 13.66,
-  "dividendYield": 1.09,
-  "dividendYieldText": "1.09%",
+  "dividendYield": 1.1,
+  "dividendYieldText": "1.10%",
   "dividendYieldBasis": "official-trailing-12m",
   "secYield": 1.06,
   "secYieldText": "1.06%",

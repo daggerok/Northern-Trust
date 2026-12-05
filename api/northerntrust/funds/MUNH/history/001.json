@@ -2,7 +2,7 @@
  "ticker": "MUNH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 70,
+ "totalRows": 71,
  "headers": [
   "Date",
   "NAV",
@@ -429,6 +429,12 @@
    "NAV": "97.72",
    "Market Price": "97.69",
    "Premium/Discount": "-0.03"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "97.88",
+   "Market Price": "97.97",
+   "Premium/Discount": "0.09"
   }
  ]
 }

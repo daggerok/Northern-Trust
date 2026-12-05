@@ -2,7 +2,7 @@
  "ticker": "FEDM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1307,
+ "totalRows": 1308,
  "headers": [
   "Date",
   "NAV",
@@ -1851,6 +1851,12 @@
    "NAV": "64.1",
    "Market Price": "63.91",
    "Premium/Discount": "-0.2"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "64.01",
+   "Market Price": "63.82",
+   "Premium/Discount": "-0.19"
   }
  ]
 }

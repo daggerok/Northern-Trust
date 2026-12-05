@@ -2,7 +2,7 @@
  "ticker": "QLC",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2815,
+ "totalRows": 2816,
  "headers": [
   "Date",
   "NAV",
@@ -4898,6 +4898,12 @@
    "Date": "Dec 03 2026",
    "NAV": "86.69",
    "Market Price": "86.7",
+   "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "85.68",
+   "Market Price": "85.69",
    "Premium/Discount": "0.01"
   }
  ]
