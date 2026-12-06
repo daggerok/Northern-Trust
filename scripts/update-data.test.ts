@@ -925,6 +925,10 @@ describe('pipeline', () => {
       const updated = index.funds[2].metrics;
       expect([updated.perf1y, updated.vsSpy1y, updated.beta1ySpy, updated.corr1ySpy, updated.relStrength3mQqq, updated.stressReturnSpy, updated.benchmarkAsOf]).toEqual([null, null, 1, 1, 0, null, '2025-10-28']);
       expect(BENCHMARK_KEYS.map((key) => index.funds[0].metrics[key])).toEqual(BENCHMARK_KEYS.map(() => null));
+      // ranges.json (price-ranges block, tap mode) from the same chart, no extra request: the 300 mocked daily closes cover 1W to 6M, 1Y and longer are null
+      const ranges = await readJson(root, 'ranges.json');
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['CCC']]);
+      expect(ranges.ranges.CCC).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
       expect(mock.urls.some((url) => url.includes('/ccc/'))).toBe(true);
       expect(mock.urls.some((url) => url.includes('/aaa/'))).toBe(false);
       expect(readdirSync(fileURLToPath(new URL('funds/', root))).sort()).toEqual(['AAA', 'BBB', 'CCC']);
