@@ -17,10 +17,10 @@
  "rows": [
   {
    "Name": "DS SMITH PLC ADR USD",
-   "Ticker": "-",
+   "Ticker": "SMDS",
    "Identifier": "23335X204",
-   "Weight": "0",
-   "Market Value": "0",
+   "Weight": "0.0038",
+   "Market Value": "5086.68",
    "Shares Held": "582",
    "Asset Category": "Materials",
    "Coupon": "0",

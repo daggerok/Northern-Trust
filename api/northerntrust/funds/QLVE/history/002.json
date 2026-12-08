@@ -2,7 +2,7 @@
  "ticker": "QLVE",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1859,
+ "totalRows": 1860,
  "headers": [
   "Date",
   "NAV",
@@ -5163,6 +5163,12 @@
    "NAV": "31.16",
    "Market Price": "31.09",
    "Premium/Discount": "-0.06"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "30.96",
+   "Market Price": "30.71",
+   "Premium/Discount": "-0.25"
   }
  ]
 }
