@@ -64,24 +64,24 @@
  "returns": {
   "derivedFrom": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "priceReturnsAsOf": "Dec 04 2026",
-   "mo1": 0.83,
-   "mo1Text": "0.83%",
+   "mo1": -2.36,
+   "mo1Text": "-2.36%",
    "qtd": 0.95,
    "qtdText": "0.95%",
-   "ytd": 11.24,
-   "ytdText": "11.24%",
-   "yr1": 15.69,
-   "yr1Text": "15.69%",
-   "yr3": 19.21,
-   "yr3Text": "19.21%",
-   "yr5": 7.79,
-   "yr5Text": "7.79%",
+   "ytd": 8.61,
+   "ytdText": "8.61%",
+   "yr1": 11.56,
+   "yr1Text": "11.56%",
+   "yr3": 14.61,
+   "yr3Text": "14.61%",
+   "yr5": 8.35,
+   "yr5Text": "8.35%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 8.11,
-   "sinceInceptionText": "8.11%"
+   "sinceInception": 7.48,
+   "sinceInceptionText": "7.48%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -206,21 +206,21 @@
   "source": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)"
  },
  "metrics": {
-  "ytd": 11.24,
-  "tr1y": 15.69,
-  "tr3y": 69.41,
-  "tr5y": 45.51,
+  "ytd": 8.61,
+  "tr1y": 11.56,
+  "tr3y": 50.55,
+  "tr5y": 49.33,
   "tr10y": null,
-  "cagr3y": 19.21,
-  "cagr5y": 7.79,
+  "cagr3y": 14.61,
+  "cagr5y": 8.35,
   "cagr10y": null,
-  "siAnn": 8.11,
+  "siAnn": 7.48,
   "dividendYield": 2.9,
   "dividendYieldText": "2.90%",
   "dividendYieldBasis": "official-trailing-12m",
   "secYield": 2.48,
   "secYieldText": "2.48%",
   "returnsBasis": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV), any missing figure filled from the daily NAV history with distributions reinvested (performanceAsOf is the official month-end table date, filled periods end at returns.monthEnd.priceReturnsAsOf)",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  }
 }

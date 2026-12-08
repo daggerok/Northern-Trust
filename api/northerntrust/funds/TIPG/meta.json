@@ -64,10 +64,10 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "priceReturnsAsOf": "Dec 04 2026",
-   "mo1": 3.38,
-   "mo1Text": "3.38%",
+   "mo1": -1.01,
+   "mo1Text": "-1.01%",
    "qtd": 1.25,
    "qtdText": "1.25%",
    "ytd": null,
