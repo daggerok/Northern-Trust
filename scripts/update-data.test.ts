@@ -269,7 +269,7 @@ describe('controls', () => {
     const defaults = configFile();
     expect(Object.keys(defaults).sort()).toEqual([...CONTROL_NAMES].sort());
     expect(Object.values(defaults).every((value) => typeof value === 'string')).toBe(true);
-    expect(defaults.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(defaults.SEC_UA).toBe('');
     expect(defaults.USE_SYSTEM_CA).toBe('auto');
     expect(resolveControls(defaults, {}, {}, {})).toEqual(defaults);
     const config = readConfig(defaults);
