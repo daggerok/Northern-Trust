@@ -1453,6 +1453,55 @@ describe('pipeline 4', () => {
 // network
 // ---------------------------------------------------------------------------
 
+describe('pipeline 5', () => {
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const start = Date.UTC(2024, 0, 2) / 1000;
+    const urls: string[] = [];
+    // every Yahoo history request answers `days` (indexes from the start); the issuer net expense ratio is `net`
+    const yahoo = (days: number[], net: string): void => {
+      installMockFetch({ funds: [{ ticker: 'AAA' }], emptyPricing: ['AAA'] });
+      const mocked = globalThis.fetch;
+      globalThis.fetch = asFetch(async (input: unknown, init?: RequestInit) => {
+        const url = new URL(String(input));
+        urls.push(url.href);
+        if (!url.hostname.includes('yahoo')) {
+          const response = await mocked(input as string, init);
+          return /aaa[-_]all\.csv$/.test(url.pathname) ? new Response((await response.text()).replace('Net Expense Ratio,".25"%', `Net Expense Ratio,"${net}"%`), { status: 200 }) : response;
+        }
+        const timestamp = days.map((day) => start + day * 86_400);
+        const close = days.map((day) => 50 + day * 0.01);
+        return Response.json({ chart: { result: [{ meta: { exchangeName: 'PCX', regularMarketPrice: 55 }, timestamp, indicators: { quote: [{ close, volume: close.map(() => 100) }], adjclose: [{ adjclose: close }] } }] } });
+      });
+    };
+    await withTempFeed(async (root) => {
+      yahoo(Array.from({ length: 500 }, (_, day) => day), '.25');
+      await runUpdater(pipelineControls({ SKIP_YAHOO: 'false' }));
+      const dir = fileURLToPath(root);
+      const published = readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8');
+      const meta = readFileSync(join(dir, 'funds/AAA/meta.json'), 'utf8');
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer net expense ratio changes
+      urls.length = 0;
+      yahoo([499 + 13], '.20');
+      const warned: string[] = [];
+      const warn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      process.exitCode = 0;
+      try {
+        await runUpdater(pipelineControls({ SKIP_YAHOO: 'false' }));
+      } finally {
+        console.warn = warn;
+      }
+      expect(process.exitCode ?? 0).toBe(0);
+      expect(readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8')).toBe(published);
+      expect(readFileSync(join(dir, 'funds/AAA/meta.json'), 'utf8')).not.toBe(meta);
+      expect(urls.some((url) => url.includes('/v8/finance/chart/AAA?') && url.includes(`period1=${start + 489 * 86_400}&`))).toBe(true); // last published day minus 10 days
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] AAA:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  });
+});
+
 describe('network', () => {
   test('a hanging request times out, is retried a bounded number of times, then fails', async () => {
     configureFetchForTests({ timeoutMs: 50 });
