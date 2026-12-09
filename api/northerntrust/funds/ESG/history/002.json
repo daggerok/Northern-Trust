@@ -2,7 +2,7 @@
  "ticker": "ESG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2615,
+ "totalRows": 2616,
  "headers": [
   "Date",
   "NAV",

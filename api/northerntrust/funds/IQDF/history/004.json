@@ -2,7 +2,7 @@
  "ticker": "IQDF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3433,
+ "totalRows": 3434,
  "headers": [
   "Date",
   "NAV",
@@ -2607,6 +2607,12 @@
    "NAV": "32.64",
    "Market Price": "32.64",
    "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "NAV": "32.64",
+   "Market Price": "32.73",
+   "Premium/Discount": "0.09"
   }
  ]
 }
