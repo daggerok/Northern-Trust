@@ -1,0 +1,140 @@
+{
+ "ticker": "QLVD",
+ "page": 2,
+ "pageSize": 250,
+ "totalRows": 261,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category",
+  "Coupon",
+  "Maturity"
+ ],
+ "rows": [
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.1816",
+   "Market Value": "-99614.78",
+   "Shares Held": "-77000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "BRITISH POUND",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.182",
+   "Market Value": "-99830.21",
+   "Shares Held": "-99830",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.2137",
+   "Market Value": "-117198.55",
+   "Shares Held": "-18950000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.2564",
+   "Market Value": "-140644.3",
+   "Shares Held": "-130420",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "JAPANESE YEN",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.2711",
+   "Market Value": "-148708.81",
+   "Shares Held": "-148709",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.2731",
+   "Market Value": "-149803.37",
+   "Shares Held": "-24034000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.3587",
+   "Market Value": "-196737.35",
+   "Shares Held": "-170000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "EURO DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.366",
+   "Market Value": "-200753.42",
+   "Shares Held": "-200753",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.366",
+   "Market Value": "-200764.81",
+   "Shares Held": "-185420",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "SWISS FRANC",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.3849",
+   "Market Value": "-211123.89",
+   "Shares Held": "-211124",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.3884",
+   "Market Value": "-213078.3",
+   "Shares Held": "-182000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  }
+ ]
+}

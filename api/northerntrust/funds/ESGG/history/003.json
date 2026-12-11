@@ -2,7 +2,7 @@
  "ticker": "ESGG",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2617,
+ "totalRows": 2618,
  "headers": [
   "Date",
   "NAV",
@@ -3711,6 +3711,12 @@
    "NAV": "226.23",
    "Market Price": "226.24",
    "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "220.59",
+   "Market Price": "220.19",
+   "Premium/Discount": "-0.4"
   }
  ]
 }

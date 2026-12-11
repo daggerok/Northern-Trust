@@ -2,7 +2,7 @@
  "ticker": "MUND",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 330,
+ "totalRows": 331,
  "headers": [
   "Date",
   "NAV",
@@ -1989,6 +1989,12 @@
    "NAV": "99.94",
    "Market Price": "100.23",
    "Premium/Discount": "0.29"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "99.53",
+   "Market Price": "99.97",
+   "Premium/Discount": "0.44"
   }
  ]
 }

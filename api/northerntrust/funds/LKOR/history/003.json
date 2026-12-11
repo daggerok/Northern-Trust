@@ -2,7 +2,7 @@
  "ticker": "LKOR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2819,
+ "totalRows": 2820,
  "headers": [
   "Date",
   "NAV",
@@ -4923,6 +4923,12 @@
    "NAV": "38.93",
    "Market Price": "39",
    "Premium/Discount": "0.07"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "39.05",
+   "Market Price": "38.99",
+   "Premium/Discount": "-0.06"
   }
  ]
 }

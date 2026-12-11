@@ -2,7 +2,7 @@
  "ticker": "MUNB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 330,
+ "totalRows": 331,
  "headers": [
   "Date",
   "NAV",
@@ -1989,6 +1989,12 @@
    "NAV": "98.99",
    "Market Price": "99.09",
    "Premium/Discount": "0.1"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "98.78",
+   "Market Price": "98.9",
+   "Premium/Discount": "0.11"
   }
  ]
 }
