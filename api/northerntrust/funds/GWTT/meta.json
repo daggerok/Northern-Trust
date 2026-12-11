@@ -1,0 +1,110 @@
+{
+ "ticker": "GWTT",
+ "name": "Northern Trust US Gigawatt ETF",
+ "category": "Equity",
+ "categoryPath": "Equity / BUSGWT",
+ "source": {
+  "fundPage": "https://etfs.ntam.northerntrust.com/us/en/individual/funds/gwtt",
+  "productData": "https://etfs.ntam.northerntrust.com/content/dam/ntflexshares/fund/gwtt/gwtt-all.csv",
+  "historicalData": "https://etfs.ntam.northerntrust.com/content/dam/ntflexshares/fund/gwtt/gwtt_pricing.json",
+  "holdingsDownload": "https://etfs.ntam.northerntrust.com/content/dam/ntflexshares/fund/gwtt/gwtt-holdings.csv",
+  "pricesDownload": "https://etfs.ntam.northerntrust.com/content/dam/ntflexshares/fund/gwtt/gwtt_pricing.json",
+  "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GWTT",
+  "holdingsSource": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)",
+  "historySource": "previous run",
+  "provider": "Northern Trust public ETF data (funds-list JSON + per-fund CSV/JSON downloads) + SEC EDGAR Form N-PORT-P (fallback) + Yahoo Finance public chart API (fallback)"
+ },
+ "identifiers": {
+  "cusip": "66516K764",
+  "isin": null,
+  "indexTicker": "BUSGWT"
+ },
+ "inception": {
+  "fundInceptionDate": "2026-12-10",
+  "shareClassInceptionDate": null,
+  "exchange": "NASDAQ"
+ },
+ "expenseRatio": {
+  "display": "0.46%",
+  "value": 0.46,
+  "gross": 0.46,
+  "net": 0.46
+ },
+ "nav": {
+  "display": "$25.00",
+  "value": 25,
+  "asOfDate": "Dec 10 2026"
+ },
+ "marketPrice": {
+  "display": "—",
+  "value": null,
+  "asOfDate": "Dec 10 2026"
+ },
+ "premiumDiscount": {
+  "display": "—",
+  "value": null
+ },
+ "aum": {
+  "display": "$1.00 M",
+  "value": 1000000,
+  "asOfDate": "Dec 10 2026",
+  "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
+ },
+ "yields": {
+  "dividendYield": null,
+  "dividendYieldText": "—",
+  "dividendYieldBasis": null,
+  "dividendYieldKind": "not published: no distributions yet",
+  "distributionRate": null,
+  "secYield": null,
+  "secYieldText": "—",
+  "secYieldKind": "not published by Northern Trust for this fund",
+  "unsubsidizedSecYield": null
+ },
+ "returns": null,
+ "distributions": {
+  "frequency": "—",
+  "paymentsPerYear": null,
+  "frequencyCode": null,
+  "headers": [
+   "Ex-Date",
+   "Amount"
+  ],
+  "rows": []
+ },
+ "holdings": {
+  "pages": [
+   "holdings/001.json"
+  ],
+  "pageSize": 250,
+  "totalRows": 75,
+  "asOfDate": "2026-12-10",
+  "asOf": "Dec 10 2026",
+  "source": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)"
+ },
+ "history": {
+  "pages": [],
+  "pageSize": 1000,
+  "totalRows": 0,
+  "asOf": "—",
+  "source": "previous run"
+ },
+ "metrics": {
+  "ytd": null,
+  "tr1y": null,
+  "tr3y": null,
+  "tr5y": null,
+  "tr10y": null,
+  "cagr3y": null,
+  "cagr5y": null,
+  "cagr10y": null,
+  "siAnn": null,
+  "dividendYield": null,
+  "dividendYieldText": "—",
+  "dividendYieldBasis": null,
+  "secYield": null,
+  "secYieldText": "—",
+  "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns; performanceAsOf is the last history date (null when the fund has no return yet)",
+  "performanceAsOf": null
+ }
+}

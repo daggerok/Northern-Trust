@@ -1,0 +1,152 @@
+{
+ "ticker": "DIRT",
+ "page": 1,
+ "pageSize": 250,
+ "totalRows": 15,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category"
+ ],
+ "rows": [
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "82.1405",
+   "Market Value": "1231923.2",
+   "Shares Held": "1231923",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "MP MATERIALS CORP COMMON STOCK USD 0.0001",
+   "Ticker": "MP",
+   "Identifier": "553368101",
+   "Weight": "8.0286",
+   "Market Value": "120410.22",
+   "Shares Held": "3318",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "USA RARE EARTH INC COMMON STOCK USD 0.0001",
+   "Ticker": "USAR",
+   "Identifier": "91733P107",
+   "Weight": "3.4144",
+   "Market Value": "51207.66",
+   "Shares Held": "7866",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "NEO PERFORMANCE MATERIALS INC COMMON STOCK CAD",
+   "Ticker": "-",
+   "Identifier": "CA64046G1063",
+   "Weight": "2.2696",
+   "Market Value": "34038.51",
+   "Shares Held": "1995",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "EURO DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "1.7184",
+   "Market Value": "25772.57",
+   "Shares Held": "23900",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "UMICORE SA COMMON STOCK EUR 0",
+   "Ticker": "-",
+   "Identifier": "BE0974320526",
+   "Weight": "1.7176",
+   "Market Value": "25759.41",
+   "Shares Held": "1380",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "ENERGY FUELS INC/CANADA COMMON STOCK CAD 0",
+   "Ticker": "UUUU",
+   "Identifier": "292671708",
+   "Weight": "0.6792",
+   "Market Value": "10186.56",
+   "Shares Held": "1944",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "REALLOYS INC COMMON STOCK USD 0.001",
+   "Ticker": "ALOY",
+   "Identifier": "75606V101",
+   "Weight": "0.6778",
+   "Market Value": "10164.78",
+   "Shares Held": "2682",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "CRITICAL METALS CORP COMMON STOCK USD 0.001",
+   "Ticker": "CRML",
+   "Identifier": "G2662B103",
+   "Weight": "0.5681",
+   "Market Value": "8520.81",
+   "Shares Held": "3657",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "NIOCORP DEVELOPMENTS LTD COMMON STOCK USD 0",
+   "Ticker": "NB",
+   "Identifier": "654484609",
+   "Weight": "0.1492",
+   "Market Value": "2238.39",
+   "Shares Held": "969",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "RAMACO RESOURCES INC COMMON STOCK USD",
+   "Ticker": "METC",
+   "Identifier": "75134P600",
+   "Weight": "0.1342",
+   "Market Value": "2012.4",
+   "Shares Held": "360",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "EVOLUTION METALS & TECHNOLOGIES CORP COMMON STOCK",
+   "Ticker": "EMAT",
+   "Identifier": "30054B107",
+   "Weight": "0.1231",
+   "Market Value": "1846.33",
+   "Shares Held": "2712",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "IDAHO STRATEGIC RESOURCES INC COMMON STOCK USD 0.1",
+   "Ticker": "IDR",
+   "Identifier": "645827205",
+   "Weight": "0.1",
+   "Market Value": "1500.42",
+   "Shares Held": "102",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "CANADIAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "0.0008",
+   "Market Value": "12.6",
+   "Shares Held": "18",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "EURO DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-1.7215",
+   "Market Value": "-25818.93",
+   "Shares Held": "-25819",
+   "Asset Category": "Cash/and or Derivatives"
+  }
+ ]
+}
