@@ -2,7 +2,7 @@
  "ticker": "MUNC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 331,
+ "totalRows": 332,
  "headers": [
   "Date",
   "NAV",
@@ -1995,6 +1995,12 @@
    "NAV": "99.2",
    "Market Price": "99.23",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "99.13",
+   "Market Price": "99.1",
+   "Premium/Discount": "-0.03"
   }
  ]
 }

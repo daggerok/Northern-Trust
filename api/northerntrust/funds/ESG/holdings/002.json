@@ -2,7 +2,7 @@
  "ticker": "ESG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 252,
+ "totalRows": 253,
  "headers": [
   "Name",
   "Ticker",
@@ -16,11 +16,22 @@
  ],
  "rows": [
   {
+   "Name": "ALCOA CORP COMMON STOCK USD 0.01",
+   "Ticker": "AA",
+   "Identifier": "013872106",
+   "Weight": "0.0124",
+   "Market Value": "16078.5",
+   "Shares Held": "450",
+   "Asset Category": "Materials",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
    "Name": "DS SMITH PLC ADR USD",
    "Ticker": "SMDS",
    "Identifier": "23335X204",
    "Weight": "0",
-   "Market Value": "10.23",
+   "Market Value": "9.75",
    "Shares Held": "1",
    "Asset Category": "Materials",
    "Coupon": "0",

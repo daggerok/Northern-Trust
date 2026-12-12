@@ -2,7 +2,7 @@
  "ticker": "TILT",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3827,
+ "totalRows": 3828,
  "headers": [
   "Date",
   "NAV",
@@ -4971,6 +4971,12 @@
    "NAV": "261.1",
    "Market Price": "260.9",
    "Premium/Discount": "-0.2"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "261.13",
+   "Market Price": "261.16",
+   "Premium/Discount": "0.03"
   }
  ]
 }

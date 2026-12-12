@@ -2,7 +2,7 @@
  "ticker": "BNDC",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2527,
+ "totalRows": 2528,
  "headers": [
   "Date",
   "NAV",
@@ -3171,6 +3171,12 @@
    "NAV": "21.38",
    "Market Price": "21.41",
    "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "21.42",
+   "Market Price": "21.4",
+   "Premium/Discount": "-0.02"
   }
  ]
 }

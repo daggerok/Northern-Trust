@@ -2,7 +2,7 @@
  "ticker": "IQDY",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3436,
+ "totalRows": 3437,
  "headers": [
   "Date",
   "NAV",
