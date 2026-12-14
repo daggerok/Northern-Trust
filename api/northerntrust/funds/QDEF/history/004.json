@@ -2,7 +2,7 @@
  "ticker": "QDEF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3513,
+ "totalRows": 3516,
  "headers": [
   "Date",
   "NAV",
@@ -3087,6 +3087,24 @@
    "NAV": "86.71",
    "Market Price": "86.71",
    "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "86.79",
+   "Market Price": "86.75",
+   "Premium/Discount": "-0.04"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "84.37",
+   "Market Price": "84.39",
+   "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "84.12",
+   "Market Price": "84.15",
+   "Premium/Discount": "0.03"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "NFRA",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3311,
+ "totalRows": 3314,
  "headers": [
   "Date",
   "NAV",
@@ -1875,6 +1875,24 @@
    "NAV": "64.75",
    "Market Price": "64.87",
    "Premium/Discount": "0.12"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "64.82",
+   "Market Price": "65.11",
+   "Premium/Discount": "0.29"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "63.81",
+   "Market Price": "63.64",
+   "Premium/Discount": "-0.17"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "63.29",
+   "Market Price": "63.42",
+   "Premium/Discount": "0.13"
   }
  ]
 }

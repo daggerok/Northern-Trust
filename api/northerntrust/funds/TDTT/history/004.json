@@ -2,7 +2,7 @@
  "ticker": "TDTT",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3824,
+ "totalRows": 3827,
  "headers": [
   "Date",
   "NAV",
@@ -4952,6 +4952,24 @@
    "Date": "Dec 08 2026",
    "NAV": "23.13",
    "Market Price": "23.14",
+   "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "23.17",
+   "Market Price": "23.17",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "23.2",
+   "Market Price": "23.2",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "23.18",
+   "Market Price": "23.19",
    "Premium/Discount": "0.01"
   }
  ]

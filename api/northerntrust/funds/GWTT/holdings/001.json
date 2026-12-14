@@ -1,0 +1,692 @@
+{
+ "ticker": "GWTT",
+ "page": 1,
+ "pageSize": 250,
+ "totalRows": 75,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category"
+ ],
+ "rows": [
+  {
+   "Name": "NEXTERA ENERGY INC COMMON STOCK USD 0.01",
+   "Ticker": "NEE",
+   "Identifier": "65339F101",
+   "Weight": "5.375",
+   "Market Value": "53744.36",
+   "Shares Held": "652",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "CHEVRON CORP COMMON STOCK USD 0.75",
+   "Ticker": "CVX",
+   "Identifier": "166764100",
+   "Weight": "5.0425",
+   "Market Value": "50419.2",
+   "Shares Held": "240",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "EXXONMOBIL HOLDINGS CORP COMMON STOCK USD",
+   "Ticker": "XOM",
+   "Identifier": "30233Q108",
+   "Weight": "4.8952",
+   "Market Value": "48947.04",
+   "Shares Held": "304",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "TESLA INC COMMON STOCK USD 0.001",
+   "Ticker": "TSLA",
+   "Identifier": "88160R101",
+   "Weight": "4.7315",
+   "Market Value": "47310.32",
+   "Shares Held": "136",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "CONOCOPHILLIPS COMMON STOCK USD 0.01",
+   "Ticker": "COP",
+   "Identifier": "20825C104",
+   "Weight": "4.6514",
+   "Market Value": "46508.8",
+   "Shares Held": "344",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "THE SOUTHERN COMPANY",
+   "Ticker": "SO",
+   "Identifier": "842587107",
+   "Weight": "3.3443",
+   "Market Value": "33439.08",
+   "Shares Held": "356",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "3.3272",
+   "Market Value": "33268.32",
+   "Shares Held": "33268",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "DUKE ENERGY CORP COMMON STOCK USD 0.001",
+   "Ticker": "DUK",
+   "Identifier": "26441C204",
+   "Weight": "3.1501",
+   "Market Value": "31497.96",
+   "Shares Held": "244",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "MARATHON PETROLEUM CORP COMMON STOCK USD 0.01",
+   "Ticker": "MPC",
+   "Identifier": "56585A102",
+   "Weight": "3.0095",
+   "Market Value": "30091.32",
+   "Shares Held": "84",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "VALERO ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "VLO",
+   "Identifier": "91913Y100",
+   "Weight": "2.8987",
+   "Market Value": "28984.2",
+   "Shares Held": "84",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "PHILLIPS 66 COMMON STOCK USD",
+   "Ticker": "PSX",
+   "Identifier": "718546104",
+   "Weight": "2.7558",
+   "Market Value": "27555.36",
+   "Shares Held": "112",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "CONSTELLATION ENERGY CORP COMMON STOCK USD",
+   "Ticker": "CEG",
+   "Identifier": "21037T109",
+   "Weight": "2.5184",
+   "Market Value": "25181.28",
+   "Shares Held": "108",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "GE VERNOVA INC COMMON STOCK USD 0.01",
+   "Ticker": "GEV",
+   "Identifier": "36828A101",
+   "Weight": "2.4906",
+   "Market Value": "24903.36",
+   "Shares Held": "36",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "WILLIAMS COS INC/THE COMMON STOCK USD 1",
+   "Ticker": "WMB",
+   "Identifier": "969457100",
+   "Weight": "2.4308",
+   "Market Value": "24305.32",
+   "Shares Held": "344",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "EOG RESOURCES INC COMMON STOCK USD 0.01",
+   "Ticker": "EOG",
+   "Identifier": "26875P101",
+   "Weight": "2.1896",
+   "Market Value": "21893.64",
+   "Shares Held": "148",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "FREEPORT-MCMORAN INC COMMON STOCK USD 0.1",
+   "Ticker": "FCX",
+   "Identifier": "35671D857",
+   "Weight": "2.0752",
+   "Market Value": "20749.44",
+   "Shares Held": "404",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "SCHLUMBERGER LIMITED",
+   "Ticker": "SLB",
+   "Identifier": "806857108",
+   "Weight": "1.9379",
+   "Market Value": "19377.28",
+   "Shares Held": "416",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "CHENIERE ENERGY INC COMMON STOCK USD 0.003",
+   "Ticker": "LNG",
+   "Identifier": "16411R208",
+   "Weight": "1.9252",
+   "Market Value": "19250.4",
+   "Shares Held": "60",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "TARGA RESOURCES CORP COMMON STOCK USD 0.001",
+   "Ticker": "TRGP",
+   "Identifier": "87612G101",
+   "Weight": "1.8458",
+   "Market Value": "18456",
+   "Shares Held": "60",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "EATON CORP PLC COMMON STOCK USD 0.01",
+   "Ticker": "ETN",
+   "Identifier": "G29183103",
+   "Weight": "1.7918",
+   "Market Value": "17916.08",
+   "Shares Held": "56",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "KINDER MORGAN INC COMMON STOCK USD 0.01",
+   "Ticker": "KMI",
+   "Identifier": "49456B101",
+   "Weight": "1.7426",
+   "Market Value": "17424.32",
+   "Shares Held": "544",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "ONEOK INC COMMON STOCK USD 0.01",
+   "Ticker": "OKE",
+   "Identifier": "30609A109",
+   "Weight": "1.622",
+   "Market Value": "16218.4",
+   "Shares Held": "176",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "ENTERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "ETR",
+   "Identifier": "29364G103",
+   "Weight": "1.5884",
+   "Market Value": "15882.48",
+   "Shares Held": "152",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "FORTINET INC COMMON STOCK USD 0.001",
+   "Ticker": "FTNT",
+   "Identifier": "34959E109",
+   "Weight": "1.4398",
+   "Market Value": "14396.76",
+   "Shares Held": "84",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "DEVON ENERGY CORP COMMON STOCK USD 0.1",
+   "Ticker": "DVN",
+   "Identifier": "25179M103",
+   "Weight": "1.3959",
+   "Market Value": "13957.92",
+   "Shares Held": "324",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "VISTRA CORP COMMON STOCK USD 0.01",
+   "Ticker": "VST",
+   "Identifier": "92840M102",
+   "Weight": "1.369",
+   "Market Value": "13688.48",
+   "Shares Held": "104",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "BAKER HUGHES CO COMMON STOCK USD 0.0001",
+   "Ticker": "BKR",
+   "Identifier": "05722G100",
+   "Weight": "1.3083",
+   "Market Value": "13081.6",
+   "Shares Held": "280",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "QUANTA SERVICES INC COMMON STOCK USD 0.00001",
+   "Ticker": "PWR",
+   "Identifier": "74762E102",
+   "Weight": "1.1973",
+   "Market Value": "11971.4",
+   "Shares Held": "20",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "EMERSON ELECTRIC CO COMMON STOCK USD 0.5",
+   "Ticker": "EMR",
+   "Identifier": "291011104",
+   "Weight": "1.1617",
+   "Market Value": "11615.84",
+   "Shares Held": "76",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "DIAMONDBACK ENERGY INC COMMON STOCK USD 0.01",
+   "Ticker": "FANG",
+   "Identifier": "25278X109",
+   "Weight": "1.0831",
+   "Market Value": "10830",
+   "Shares Held": "60",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "OCCIDENTAL PETROLEUM CORP COMMON STOCK USD 0.2",
+   "Ticker": "OXY",
+   "Identifier": "674599105",
+   "Weight": "1.0727",
+   "Market Value": "10726.32",
+   "Shares Held": "204",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "AMERICAN ELECTRIC POWER CO INC COMMON STOCK USD",
+   "Ticker": "AEP",
+   "Identifier": "025537101",
+   "Weight": "0.9927",
+   "Market Value": "9925.6",
+   "Shares Held": "80",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "AMERICAN WATER WORKS CO INC COMMON STOCK USD 0.01",
+   "Ticker": "AWK",
+   "Identifier": "030420103",
+   "Weight": "0.9488",
+   "Market Value": "9486.6",
+   "Shares Held": "60",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "EQT CORP COMMON STOCK USD 0",
+   "Ticker": "EQT",
+   "Identifier": "26884L109",
+   "Weight": "0.8965",
+   "Market Value": "8963.68",
+   "Shares Held": "176",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "VERTIV HOLDINGS CO",
+   "Ticker": "VRT",
+   "Identifier": "92537N108",
+   "Weight": "0.8865",
+   "Market Value": "8863.92",
+   "Shares Held": "52",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "ATMOS ENERGY CORP COMMON STOCK USD 0",
+   "Ticker": "ATO",
+   "Identifier": "049560105",
+   "Weight": "0.8746",
+   "Market Value": "8744.84",
+   "Shares Held": "52",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "THE DETROIT EDISON COMPANY",
+   "Ticker": "DTE",
+   "Identifier": "233331107",
+   "Weight": "0.8688",
+   "Market Value": "8686.72",
+   "Shares Held": "64",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "DOMINION ENERGY INC COMMON STOCK USD 0",
+   "Ticker": "D",
+   "Identifier": "25746U109",
+   "Weight": "0.7881",
+   "Market Value": "7880.4",
+   "Shares Held": "120",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "SEMPRA COMMON STOCK USD 0",
+   "Ticker": "SRE",
+   "Identifier": "816851109",
+   "Weight": "0.7259",
+   "Market Value": "7257.88",
+   "Shares Held": "92",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "CMS ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "CMS",
+   "Identifier": "125896100",
+   "Weight": "0.7031",
+   "Market Value": "7030",
+   "Shares Held": "100",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "XCEL ENERGY INC COMMON STOCK USD 2.5",
+   "Ticker": "XEL",
+   "Identifier": "98389B100",
+   "Weight": "0.6856",
+   "Market Value": "6855.2",
+   "Shares Held": "88",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "TECHNIPFMC PLC COMMON STOCK USD 1",
+   "Ticker": "FTI",
+   "Identifier": "G87110105",
+   "Weight": "0.6763",
+   "Market Value": "6762.56",
+   "Shares Held": "112",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "NISOURCE INC COMMON STOCK USD 0.01",
+   "Ticker": "NI",
+   "Identifier": "65473P105",
+   "Weight": "0.667",
+   "Market Value": "6669.76",
+   "Shares Held": "152",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "HALLIBURTON CO COMMON STOCK USD 2.5",
+   "Ticker": "HAL",
+   "Identifier": "406216101",
+   "Weight": "0.6409",
+   "Market Value": "6408.76",
+   "Shares Held": "212",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "EXELON CORP COMMON STOCK USD 0",
+   "Ticker": "EXC",
+   "Identifier": "30161N101",
+   "Weight": "0.64",
+   "Market Value": "6399.36",
+   "Shares Held": "144",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "NRG ENERGY INC COMMON STOCK USD 0.01",
+   "Ticker": "NRG",
+   "Identifier": "629377508",
+   "Weight": "0.6287",
+   "Market Value": "6286.72",
+   "Shares Held": "64",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "CONSOLIDATED EDISON COMPANY OF NEW YORK INC.",
+   "Ticker": "ED",
+   "Identifier": "209115104",
+   "Weight": "0.6177",
+   "Market Value": "6176.04",
+   "Shares Held": "52",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "EVERGY INC COMMON STOCK USD 0",
+   "Ticker": "EVRG",
+   "Identifier": "30034W106",
+   "Weight": "0.6017",
+   "Market Value": "6016.32",
+   "Shares Held": "72",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "ALLIANT ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "LNT",
+   "Identifier": "018802108",
+   "Weight": "0.5733",
+   "Market Value": "5732.8",
+   "Shares Held": "80",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "TALEN ENERGY CORP COMMON STOCK USD 0.001",
+   "Ticker": "TLN",
+   "Identifier": "87422Q109",
+   "Weight": "0.5728",
+   "Market Value": "5727.68",
+   "Shares Held": "16",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "EXPAND ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "EXE",
+   "Identifier": "165167735",
+   "Weight": "0.5419",
+   "Market Value": "5418.24",
+   "Shares Held": "64",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "TEXAS PACIFIC LAND CORP COMMON STOCK USD 0.01",
+   "Ticker": "TPL",
+   "Identifier": "88262P102",
+   "Weight": "0.5356",
+   "Market Value": "5355.6",
+   "Shares Held": "20",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "WEC ENERGY GROUP INC COMMON STOCK USD 0.01",
+   "Ticker": "WEC",
+   "Identifier": "92939U106",
+   "Weight": "0.517",
+   "Market Value": "5169.56",
+   "Shares Held": "44",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "PUBLIC SERVICE ENTERPRISE GROUP INC COMMON STOCK",
+   "Ticker": "PEG",
+   "Identifier": "744573106",
+   "Weight": "0.5012",
+   "Market Value": "5011.6",
+   "Shares Held": "68",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "AMEREN CORP COMMON STOCK USD 0.01",
+   "Ticker": "AEE",
+   "Identifier": "023608102",
+   "Weight": "0.4365",
+   "Market Value": "4364.8",
+   "Shares Held": "40",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "PG&E CORP COMMON STOCK USD 0",
+   "Ticker": "PCG",
+   "Identifier": "69331C108",
+   "Weight": "0.4312",
+   "Market Value": "4312",
+   "Shares Held": "308",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "ESSENTIAL UTILITIES INC COMMON STOCK USD 0.5",
+   "Ticker": "WTRG",
+   "Identifier": "29670G102",
+   "Weight": "0.4195",
+   "Market Value": "4194.08",
+   "Shares Held": "88",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "PINNACLE WEST CAPITAL CORP COMMON STOCK USD 0",
+   "Ticker": "PNW",
+   "Identifier": "723484101",
+   "Weight": "0.3982",
+   "Market Value": "3981.6",
+   "Shares Held": "40",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "FIRST SOLAR INC COMMON STOCK USD 0.001",
+   "Ticker": "FSLR",
+   "Identifier": "336433107",
+   "Weight": "0.3941",
+   "Market Value": "3940.72",
+   "Shares Held": "28",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "HF SINCLAIR CORP COMMON STOCK USD",
+   "Ticker": "DINO",
+   "Identifier": "403949100",
+   "Weight": "0.3791",
+   "Market Value": "3791.04",
+   "Shares Held": "44",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "CENTERPOINT ENERGY INC COMMON STOCK USD 0.01",
+   "Ticker": "CNP",
+   "Identifier": "15189T107",
+   "Weight": "0.3786",
+   "Market Value": "3785.8",
+   "Shares Held": "92",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "EVERSOURCE ENERGY COMMON STOCK USD 5",
+   "Ticker": "ES",
+   "Identifier": "30040W108",
+   "Weight": "0.3659",
+   "Market Value": "3658.72",
+   "Shares Held": "52",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "EDISON INTERNATIONAL COMMON STOCK USD 0",
+   "Ticker": "EIX",
+   "Identifier": "281020107",
+   "Weight": "0.3504",
+   "Market Value": "3503.92",
+   "Shares Held": "56",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "FIRSTENERGY CORP COMMON STOCK USD 0.1",
+   "Ticker": "FE",
+   "Identifier": "337932107",
+   "Weight": "0.3464",
+   "Market Value": "3463.32",
+   "Shares Held": "76",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "PPL CORP COMMON STOCK USD 0.01",
+   "Ticker": "PPL",
+   "Identifier": "69351T106",
+   "Weight": "0.3372",
+   "Market Value": "3372",
+   "Shares Held": "100",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "HUBBELL INC COMMON STOCK USD 0.01",
+   "Ticker": "HUBB",
+   "Identifier": "443510607",
+   "Weight": "0.3348",
+   "Market Value": "3347.84",
+   "Shares Held": "8",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "OGE ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "OGE",
+   "Identifier": "670837103",
+   "Weight": "0.3263",
+   "Market Value": "3262.72",
+   "Shares Held": "64",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "NVENT ELECTRIC PLC COMMON STOCK USD 0.01",
+   "Ticker": "NVT",
+   "Identifier": "G6700G107",
+   "Weight": "0.2619",
+   "Market Value": "2619.12",
+   "Shares Held": "24",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "NATIONAL FUEL GAS CO COMMON STOCK USD 1",
+   "Ticker": "NFG",
+   "Identifier": "636180101",
+   "Weight": "0.2318",
+   "Market Value": "2317.76",
+   "Shares Held": "32",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "IDACORP INC COMMON STOCK USD 0",
+   "Ticker": "IDA",
+   "Identifier": "451107106",
+   "Weight": "0.2214",
+   "Market Value": "2214.08",
+   "Shares Held": "16",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "UGI CORP COMMON STOCK USD 0",
+   "Ticker": "UGI",
+   "Identifier": "902681105",
+   "Weight": "0.2214",
+   "Market Value": "2213.4",
+   "Shares Held": "68",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "TXNM ENERGY INC COMMON STOCK USD 0",
+   "Ticker": "TXNM",
+   "Identifier": "69349H107",
+   "Weight": "0.2137",
+   "Market Value": "2136.96",
+   "Shares Held": "36",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "SOUTHWEST GAS HOLDINGS INC COMMON STOCK USD 1",
+   "Ticker": "SWX",
+   "Identifier": "844895102",
+   "Weight": "0.2055",
+   "Market Value": "2054.88",
+   "Shares Held": "24",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "ORMAT TECHNOLOGIES INC COMMON STOCK USD 0.001",
+   "Ticker": "ORA",
+   "Identifier": "686688102",
+   "Weight": "0.1611",
+   "Market Value": "1610.8",
+   "Shares Held": "20",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "MASTEC INC COMMON STOCK USD 0.1",
+   "Ticker": "MTZ",
+   "Identifier": "576323109",
+   "Weight": "0.1326",
+   "Market Value": "1325.52",
+   "Shares Held": "8",
+   "Asset Category": "Industrials"
+  }
+ ]
+}
