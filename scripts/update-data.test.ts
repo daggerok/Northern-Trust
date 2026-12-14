@@ -1495,7 +1495,7 @@ describe('pipeline 5', () => {
       expect(readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8')).toBe(published);
       expect(readFileSync(join(dir, 'funds/AAA/meta.json'), 'utf8')).not.toBe(meta);
       expect(urls.some((url) => url.includes('/v8/finance/chart/AAA?') && url.includes(`period1=${start + 489 * 86_400}&`))).toBe(true); // last published day minus 10 days
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] AAA:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] AAA:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
