@@ -2,7 +2,7 @@
  "ticker": "MUNA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 332,
+ "totalRows": 333,
  "headers": [
   "Date",
   "NAV",
@@ -2001,6 +2001,12 @@
    "NAV": "99.33",
    "Market Price": "99.57",
    "Premium/Discount": "0.24"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "99.33",
+   "Market Price": "99.54",
+   "Premium/Discount": "0.21"
   }
  ]
 }

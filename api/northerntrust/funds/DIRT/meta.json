@@ -11,7 +11,7 @@
   "pricesDownload": "https://etfs.ntam.northerntrust.com/content/dam/ntflexshares/fund/dirt/dirt_pricing.json",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DIRT",
   "holdingsSource": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)",
-  "historySource": "Yahoo Finance public chart API (adjusted close)",
+  "historySource": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)",
   "provider": "Northern Trust public ETF data (funds-list JSON + per-fund CSV/JSON downloads) + SEC EDGAR Form N-PORT-P (fallback) + Yahoo Finance public chart API (fallback)"
  },
  "identifiers": {
@@ -31,23 +31,23 @@
   "net": 0.53
  },
  "nav": {
-  "display": "$25.00",
-  "value": 25,
-  "asOfDate": "Dec 10 2026"
+  "display": "$25.21",
+  "value": 25.21,
+  "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
-  "display": "$24.66",
-  "value": 24.66,
-  "asOfDate": "Dec 10 2026"
+  "display": "$24.45",
+  "value": 24.45,
+  "asOfDate": "Dec 14 2026"
  },
  "premiumDiscount": {
-  "display": "-1.36%",
-  "value": -1.36
+  "display": "-3.01%",
+  "value": -3.0101
  },
  "aum": {
-  "display": "$1.50 M",
-  "value": 1500000,
-  "asOfDate": "Dec 10 2026",
+  "display": "$1.51 M",
+  "value": 1512320.65,
+  "asOfDate": "Dec 14 2026",
   "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
  },
  "yields": {
@@ -64,8 +64,8 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
-   "priceReturnsAsOf": "Dec 11 2026",
+   "asOfDate": "Dec 14 2026",
+   "priceReturnsAsOf": "Dec 14 2026",
    "mo1": null,
    "mo1Text": "—",
    "qtd": null,
@@ -108,9 +108,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 15,
-  "asOfDate": "2026-12-10",
-  "asOf": "Dec 10 2026",
+  "totalRows": 47,
+  "asOfDate": "2026-12-14",
+  "asOf": "Dec 14 2026",
   "source": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)"
  },
  "history": {
@@ -118,9 +118,9 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1,
-  "asOf": "Dec 11 2026",
-  "source": "Yahoo Finance public chart API (adjusted close)"
+  "totalRows": 2,
+  "asOf": "Dec 14 2026",
+  "source": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)"
  },
  "metrics": {
   "ytd": null,

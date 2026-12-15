@@ -1,0 +1,26 @@
+{
+ "ticker": "GWTT",
+ "page": 1,
+ "pageSize": 1000,
+ "totalRows": 2,
+ "headers": [
+  "Date",
+  "NAV",
+  "Market Price",
+  "Premium/Discount"
+ ],
+ "rows": [
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "24.29",
+   "Market Price": "24.29",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "24.27",
+   "Market Price": "24.3",
+   "Premium/Discount": "0.02"
+  }
+ ]
+}
