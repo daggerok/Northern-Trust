@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:11:37Z",
+ "generatedAt": "2026-12-15T11:00:45Z",
  "source": {
   "provider": "Northern Trust Asset Management (US ETFs)",
   "market": "us",
@@ -182,14 +182,14 @@
    },
    "returns": {
     "monthEnd": {
-     "asOfDate": "Dec 14 2026",
+     "asOfDate": "Nov 30 2026",
      "priceReturnsAsOf": "Dec 14 2026",
-     "mo1": null,
-     "mo1Text": "—",
+     "mo1": 0.05,
+     "mo1Text": "0.05%",
      "qtd": null,
      "qtdText": "—",
-     "ytd": null,
-     "ytdText": "—",
+     "ytd": 1.71,
+     "ytdText": "1.71%",
      "yr1": null,
      "yr1Text": "—",
      "yr3": null,
@@ -212,7 +212,7 @@
     }
    },
    "metrics": {
-    "ytd": null,
+    "ytd": 1.71,
     "tr1y": null,
     "tr3y": null,
     "tr5y": null,
@@ -282,8 +282,8 @@
     "stressReturnQqq": null,
     "stressBasisQqq": null,
     "benchmarkAsOf": "2026-12-14",
-    "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns; performanceAsOf is the last history date (null when the fund has no return yet)",
-    "performanceAsOf": null
+    "returnsBasis": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV), any missing figure filled from the daily NAV history with distributions reinvested (performanceAsOf is the official month-end table date, filled periods end at returns.monthEnd.priceReturnsAsOf)",
+    "performanceAsOf": "2026-11-30"
    },
    "holdings": 47,
    "history": 2
