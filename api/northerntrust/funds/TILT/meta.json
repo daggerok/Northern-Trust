@@ -31,34 +31,34 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$258.16",
-  "value": 258.16,
-  "asOfDate": "Dec 14 2026"
+  "display": "$254.51",
+  "value": 254.51,
+  "asOfDate": "Dec 15 2026"
  },
  "marketPrice": {
   "display": "$258.61",
   "value": 258.61,
-  "asOfDate": "Dec 14 2026"
+  "asOfDate": "Dec 15 2026"
  },
  "premiumDiscount": {
-  "display": "0.17%",
-  "value": 0.1747
+  "display": "1.61%",
+  "value": 1.6099
  },
  "aum": {
-  "display": "$2,026.55 M",
-  "value": 2026547926.51,
-  "asOfDate": "Dec 14 2026",
+  "display": "$2,023.37 M",
+  "value": 2023374795.16,
+  "asOfDate": "Dec 15 2026",
   "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
  },
  "yields": {
-  "dividendYield": 1.16,
-  "dividendYieldText": "1.16%",
+  "dividendYield": 1.17,
+  "dividendYieldText": "1.17%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month dividend yield (official Northern Trust full-data CSV), as of Dec 14 2026",
+  "dividendYieldKind": "12-month dividend yield (official Northern Trust full-data CSV), as of Dec 15 2026",
   "distributionRate": null,
   "secYield": 1.06,
   "secYieldText": "1.06%",
-  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 14 2026",
+  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 15 2026",
   "unsubsidizedSecYield": 1.06
  },
  "returns": {
@@ -308,9 +308,9 @@
    "holdings/008.json"
   ],
   "pageSize": 250,
-  "totalRows": 1895,
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
+  "totalRows": 1892,
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
   "source": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)"
  },
  "history": {
@@ -335,8 +335,8 @@
   "cagr5y": 10.58,
   "cagr10y": 12.82,
   "siAnn": 13.39,
-  "dividendYield": 1.16,
-  "dividendYieldText": "1.16%",
+  "dividendYield": 1.17,
+  "dividendYieldText": "1.17%",
   "dividendYieldBasis": "official-trailing-12m",
   "secYield": 1.06,
   "secYieldText": "1.06%",
