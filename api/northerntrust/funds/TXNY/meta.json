@@ -65,11 +65,11 @@
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 14 2026",
+   "priceReturnsAsOf": "Dec 15 2026",
    "mo1": 0.76,
    "mo1Text": "0.76%",
-   "qtd": 2.65,
-   "qtdText": "2.65%",
+   "qtd": 2.53,
+   "qtdText": "2.53%",
    "ytd": null,
    "ytdText": "—",
    "yr1": null,
@@ -129,8 +129,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 58,
-  "asOf": "Dec 14 2026",
+  "totalRows": 59,
+  "asOf": "Dec 15 2026",
   "source": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)"
  },
  "metrics": {
