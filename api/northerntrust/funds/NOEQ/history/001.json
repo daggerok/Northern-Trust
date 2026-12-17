@@ -2,7 +2,7 @@
  "ticker": "NOEQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 186,
+ "totalRows": 187,
  "headers": [
   "Date",
   "NAV",
@@ -1123,8 +1123,14 @@
   {
    "Date": "Dec 15 2026",
    "NAV": "26.32",
-   "Market Price": "26.71",
-   "Premium/Discount": "0.39"
+   "Market Price": "26.35",
+   "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "26.56",
+   "Market Price": "26.6",
+   "Premium/Discount": "0.04"
   }
  ]
 }
