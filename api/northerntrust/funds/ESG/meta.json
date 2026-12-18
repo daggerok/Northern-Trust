@@ -51,8 +51,8 @@
   "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
  },
  "yields": {
-  "dividendYield": 0.8,
-  "dividendYieldText": "0.80%",
+  "dividendYield": 1.46,
+  "dividendYieldText": "1.46%",
   "dividendYieldBasis": "indicated",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": null,
@@ -265,6 +265,10 @@
    [
     "09/18/2026",
     "0.345209"
+   ],
+   [
+    "12/18/2026",
+    "0.635151"
    ]
   ]
  },
@@ -300,8 +304,8 @@
   "cagr5y": 10.84,
   "cagr10y": 14.63,
   "siAnn": 14.45,
-  "dividendYield": 0.8,
-  "dividendYieldText": "0.80%",
+  "dividendYield": 1.46,
+  "dividendYieldText": "1.46%",
   "dividendYieldBasis": "indicated",
   "secYield": 0.95,
   "secYieldText": "0.95%",
