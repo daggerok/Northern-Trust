@@ -2,7 +2,7 @@
  "ticker": "FEIG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1316,
+ "totalRows": 1317,
  "headers": [
   "Date",
   "NAV",
@@ -1905,6 +1905,12 @@
    "NAV": "39.04",
    "Market Price": "39.05",
    "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "38.93",
+   "Market Price": "38.97",
+   "Premium/Discount": "0.04"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "TIPH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 79,
+ "totalRows": 80,
  "headers": [
   "Date",
   "NAV",
@@ -483,6 +483,12 @@
    "NAV": "95.54",
    "Market Price": "95.64",
    "Premium/Discount": "0.1"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "94.9",
+   "Market Price": "95.03",
+   "Premium/Discount": "0.13"
   }
  ]
 }

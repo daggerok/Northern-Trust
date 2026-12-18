@@ -2,7 +2,7 @@
  "ticker": "TXCA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 60,
+ "totalRows": 61,
  "headers": [
   "Date",
   "NAV",
@@ -369,6 +369,12 @@
    "NAV": "50.58",
    "Market Price": "50.63",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "50.56",
+   "Market Price": "50.57",
+   "Premium/Discount": "0"
   }
  ]
 }

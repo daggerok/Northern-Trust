@@ -1,0 +1,96 @@
+{
+ "ticker": "TAXS",
+ "page": 13,
+ "pageSize": 250,
+ "totalRows": 3007,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category",
+  "Coupon",
+  "Maturity"
+ ],
+ "rows": [
+  {
+   "Name": "NEWARK N J GO QUALIFIED REF BDS 2020 A 27/AUG/2020",
+   "Ticker": "-",
+   "Identifier": "650367PP4",
+   "Weight": "0.0022",
+   "Market Value": "5070.87",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Oct 01 2027"
+  },
+  {
+   "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV BDS 2024E",
+   "Ticker": "-",
+   "Identifier": "56035DJE3",
+   "Weight": "0.0022",
+   "Market Value": "5068.48",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Dec 01 2029"
+  },
+  {
+   "Name": "SAN ANTONIO TEX PUB FACS CORP LEASE REV REF IMPT",
+   "Ticker": "-",
+   "Identifier": "796334BD1",
+   "Weight": "0.0022",
+   "Market Value": "5059.59",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Sep 15 2027"
+  },
+  {
+   "Name": "ROUND ROCK TEX INDPT SCH DIST UNLTD TAX REF BDS",
+   "Ticker": "-",
+   "Identifier": "779240TA8",
+   "Weight": "0.0022",
+   "Market Value": "5055.51",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Aug 01 2027"
+  },
+  {
+   "Name": "GREAT LAKES WTR AUTH MICH WTR SUPPLY SYS REV REF",
+   "Ticker": "-",
+   "Identifier": "39081JBT4",
+   "Weight": "0.0022",
+   "Market Value": "5040.67",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Jul 01 2027"
+  },
+  {
+   "Name": "INDIANAPOLIS IND LOC PUB IMPT BD BK CMNTY JUSTICE",
+   "Ticker": "-",
+   "Identifier": "45528UYS4",
+   "Weight": "0.0022",
+   "Market Value": "5010.21",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5",
+   "Maturity": "Feb 01 2027"
+  },
+  {
+   "Name": "METROPOLITAN GOVT NASHVILLE & DAVIDSON CNTY TENN",
+   "Ticker": "-",
+   "Identifier": "592112WH5",
+   "Weight": "0.0022",
+   "Market Value": "5001.57",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "4",
+   "Maturity": "Jan 01 2027"
+  }
+ ]
+}

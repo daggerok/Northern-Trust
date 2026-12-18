@@ -16,22 +16,11 @@
  ],
  "rows": [
   {
-   "Name": "CASH",
-   "Ticker": "-",
-   "Identifier": "USD_CCASH",
-   "Weight": "22.6322",
-   "Market Value": "5991534.33",
-   "Shares Held": "5991534",
-   "Asset Category": "-",
-   "Coupon": "0",
-   "Maturity": ""
-  },
-  {
    "Name": "UNITED STATES OF AMERICA NOTES FIXED 1.625%",
    "Ticker": "-",
    "Identifier": "91282CFR7",
-   "Weight": "20.5016",
-   "Market Value": "5427497.17",
+   "Weight": "26.5493",
+   "Market Value": "5428547.93",
    "Shares Held": "4829000",
    "Asset Category": "-",
    "Coupon": "1.625",
@@ -41,8 +30,8 @@
    "Name": "UNITED STATES OF AMERICA NOTES FIXED 2.375%",
    "Ticker": "-",
    "Identifier": "91282CJH5",
-   "Weight": "19.9233",
-   "Market Value": "5274386.72",
+   "Weight": "25.777",
+   "Market Value": "5270642.95",
    "Shares Held": "4829000",
    "Asset Category": "-",
    "Coupon": "2.375",
@@ -52,8 +41,8 @@
    "Name": "UNITED STATES OF AMERICA NOTES FIXED 1.625%",
    "Ticker": "-",
    "Identifier": "91282CLV1",
-   "Weight": "18.9786",
-   "Market Value": "5024299.01",
+   "Weight": "24.536",
+   "Market Value": "5016899.76",
    "Shares Held": "4829000",
    "Asset Category": "-",
    "Coupon": "1.625",
@@ -63,12 +52,23 @@
    "Name": "UNITED STATES OF AMERICA NOTES FIXED 1.125%",
    "Ticker": "-",
    "Identifier": "91282CPH8",
-   "Weight": "17.9644",
-   "Market Value": "4755805.21",
+   "Weight": "23.2084",
+   "Market Value": "4745440.73",
    "Shares Held": "4829000",
    "Asset Category": "-",
    "Coupon": "1.125",
    "Maturity": "Oct 15 2030"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "USD_CCASH",
+   "Weight": "-0.0707",
+   "Market Value": "-14445.89",
+   "Shares Held": "-14446",
+   "Asset Category": "-",
+   "Coupon": "0",
+   "Maturity": ""
   }
  ]
 }
