@@ -2,7 +2,7 @@
  "ticker": "QDF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3520,
+ "totalRows": 3521,
  "headers": [
   "Date",
   "NAV",
@@ -3129,6 +3129,12 @@
    "NAV": "83.83",
    "Market Price": "83.82",
    "Premium/Discount": "-0.02"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "84.33",
+   "Market Price": "84.3",
+   "Premium/Discount": "-0.03"
   }
  ]
 }

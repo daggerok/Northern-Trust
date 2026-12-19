@@ -2,7 +2,7 @@
  "ticker": "SKOR",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3041,
+ "totalRows": 3042,
  "headers": [
   "Date",
   "NAV",
@@ -255,6 +255,12 @@
    "NAV": "46.94",
    "Market Price": "46.98",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "46.79",
+   "Market Price": "46.82",
+   "Premium/Discount": "0.02"
   }
  ]
 }

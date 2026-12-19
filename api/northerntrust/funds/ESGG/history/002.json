@@ -2,7 +2,7 @@
  "ticker": "ESGG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2623,
+ "totalRows": 2624,
  "headers": [
   "Date",
   "NAV",

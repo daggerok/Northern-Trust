@@ -1,0 +1,107 @@
+{
+ "ticker": "IQDF",
+ "page": 2,
+ "pageSize": 250,
+ "totalRows": 258,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category",
+  "Coupon",
+  "Maturity"
+ ],
+ "rows": [
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0339",
+   "Market Value": "-357770",
+   "Shares Held": "-280000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0352",
+   "Market Value": "-371114.89",
+   "Shares Held": "-60000000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0387",
+   "Market Value": "-408494.12",
+   "Shares Held": "-3200000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0941",
+   "Market Value": "-993147",
+   "Shares Held": "-930000",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "JAPANESE YEN",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.1124",
+   "Market Value": "-1185790.35",
+   "Shares Held": "-1185790",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.1558",
+   "Market Value": "-1643963.36",
+   "Shares Held": "-1533812",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.1797",
+   "Market Value": "-1895996.47",
+   "Shares Held": "-1630364",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "U.S. DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.2123",
+   "Market Value": "-2240401.1",
+   "Shares Held": "-359617715",
+   "Asset Category": "Cash/and or Derivatives",
+   "Coupon": "0",
+   "Maturity": ""
+  }
+ ]
+}
