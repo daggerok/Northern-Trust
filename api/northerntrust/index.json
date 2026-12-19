@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:37:26Z",
+ "generatedAt": "2026-12-19T17:52:38Z",
  "source": {
   "provider": "Northern Trust Asset Management (US ETFs)",
   "market": "us",
@@ -4357,7 +4357,7 @@
     "beta1yQqq": 0,
     "corr1yQqq": 0.01,
     "upCapture3yQqq": 9.41,
-    "downCapture3yQqq": -10.24,
+    "downCapture3yQqq": -10.23,
     "relStrength3mQqq": 7.99,
     "stressReturnQqq": 0.53,
     "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
