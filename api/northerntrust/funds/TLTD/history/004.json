@@ -2,7 +2,7 @@
  "ticker": "TLTD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3572,
+ "totalRows": 3577,
  "headers": [
   "Date",
   "NAV",
@@ -3441,6 +3441,36 @@
    "NAV": "94.81",
    "Market Price": "94.12",
    "Premium/Discount": "-0.69"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "94.07",
+   "Market Price": "93.48",
+   "Premium/Discount": "-0.58"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "92.87",
+   "Market Price": "93.06",
+   "Premium/Discount": "0.19"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "94.06",
+   "Market Price": "94.46",
+   "Premium/Discount": "0.41"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "93.98",
+   "Market Price": "93.82",
+   "Premium/Discount": "-0.17"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "94.9",
+   "Market Price": "94.81",
+   "Premium/Discount": "-0.1"
   }
  ]
 }

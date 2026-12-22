@@ -2,7 +2,7 @@
  "ticker": "BNDC",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2530,
+ "totalRows": 2534,
  "headers": [
   "Date",
   "NAV",
@@ -3187,8 +3187,32 @@
   {
    "Date": "Dec 15 2026",
    "NAV": "21.47",
-   "Market Price": "21.45",
-   "Premium/Discount": "-0.02"
+   "Market Price": "21.47",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "21.41",
+   "Market Price": "21.4",
+   "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "21.33",
+   "Market Price": "21.32",
+   "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "21.35",
+   "Market Price": "21.34",
+   "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "21.3",
+   "Market Price": "21.31",
+   "Premium/Discount": "0"
   }
  ]
 }

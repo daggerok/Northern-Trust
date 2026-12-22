@@ -2,7 +2,7 @@
  "ticker": "ESG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 251,
+ "totalRows": 257,
  "headers": [
   "Name",
   "Ticker",
@@ -15,6 +15,72 @@
   "Maturity"
  ],
  "rows": [
+  {
+   "Name": "BURLINGTON STORES INC COMMON STOCK USD 0.0001",
+   "Ticker": "BURL",
+   "Identifier": "122017106",
+   "Weight": "0.0202",
+   "Market Value": "26592",
+   "Shares Held": "120",
+   "Asset Category": "Consumer Discretionary",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "SOMNIGROUP INTERNATIONAL INC COMMON STOCK USD 0.01",
+   "Ticker": "SGI",
+   "Identifier": "88023U101",
+   "Weight": "0.0201",
+   "Market Value": "26518.5",
+   "Shares Held": "450",
+   "Asset Category": "Consumer Discretionary",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "ALLIANT ENERGY CORP COMMON STOCK USD 0.01",
+   "Ticker": "LNT",
+   "Identifier": "018802108",
+   "Weight": "0.0174",
+   "Market Value": "22964.7",
+   "Shares Held": "330",
+   "Asset Category": "Utilities",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "DOW INC COMMON STOCK USD 0.01",
+   "Ticker": "DOW",
+   "Identifier": "260557103",
+   "Weight": "0.0172",
+   "Market Value": "22715.7",
+   "Shares Held": "870",
+   "Asset Category": "Materials",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "CH ROBINSON WORLDWIDE INC COMMON STOCK USD 0.1",
+   "Ticker": "CHRW",
+   "Identifier": "12541W209",
+   "Weight": "0.0164",
+   "Market Value": "21622.5",
+   "Shares Held": "150",
+   "Asset Category": "Industrials",
+   "Coupon": "0",
+   "Maturity": ""
+  },
+  {
+   "Name": "GUIDEWIRE SOFTWARE INC COMMON STOCK USD 0.0001",
+   "Ticker": "GWRE",
+   "Identifier": "40171V100",
+   "Weight": "0.0091",
+   "Market Value": "11981.7",
+   "Shares Held": "90",
+   "Asset Category": "Information Technology",
+   "Coupon": "0",
+   "Maturity": ""
+  },
   {
    "Name": "TPG INC RIGHT USD",
    "Ticker": "-",

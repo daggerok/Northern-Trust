@@ -2,7 +2,7 @@
  "ticker": "RAVI",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3563,
+ "totalRows": 3568,
  "headers": [
   "Date",
   "NAV",
@@ -3387,6 +3387,36 @@
    "NAV": "75.03",
    "Market Price": "75.03",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "75.04",
+   "Market Price": "75.05",
+   "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "75.04",
+   "Market Price": "75.07",
+   "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "75.03",
+   "Market Price": "75.05",
+   "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "74.76",
+   "Market Price": "74.78",
+   "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "74.77",
+   "Market Price": "74.78",
+   "Premium/Discount": "0.01"
   }
  ]
 }

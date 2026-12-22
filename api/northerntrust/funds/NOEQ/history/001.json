@@ -2,7 +2,7 @@
  "ticker": "NOEQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 185,
+ "totalRows": 190,
  "headers": [
   "Date",
   "NAV",
@@ -1119,6 +1119,36 @@
    "NAV": "26.66",
    "Market Price": "26.71",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "26.32",
+   "Market Price": "26.35",
+   "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "26.56",
+   "Market Price": "26.6",
+   "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "27.4",
+   "Market Price": "27.37",
+   "Premium/Discount": "-0.03"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "27.71",
+   "Market Price": "27.7",
+   "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "27.93",
+   "Market Price": "27.94",
+   "Premium/Discount": "0"
   }
  ]
 }

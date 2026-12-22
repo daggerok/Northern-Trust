@@ -2,7 +2,7 @@
  "ticker": "QDF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3517,
+ "totalRows": 3522,
  "headers": [
   "Date",
   "NAV",
@@ -3111,6 +3111,36 @@
    "NAV": "82",
    "Market Price": "82.05",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "80.58",
+   "Market Price": "80.69",
+   "Premium/Discount": "0.11"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "81.53",
+   "Market Price": "81.53",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "83.83",
+   "Market Price": "83.82",
+   "Premium/Discount": "-0.02"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "84.33",
+   "Market Price": "84.3",
+   "Premium/Discount": "-0.03"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "84.63",
+   "Market Price": "84.63",
+   "Premium/Discount": "0"
   }
  ]
 }

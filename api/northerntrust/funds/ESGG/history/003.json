@@ -2,7 +2,7 @@
  "ticker": "ESGG",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2621,
+ "totalRows": 2625,
  "headers": [
   "Date",
   "NAV",
@@ -3733,8 +3733,32 @@
   {
    "Date": "Dec 15 2026",
    "NAV": "215.96",
-   "Market Price": "218.38",
-   "Premium/Discount": "2.41"
+   "Market Price": "215.89",
+   "Premium/Discount": "-0.08"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "217.3",
+   "Market Price": "217.52",
+   "Premium/Discount": "0.23"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "223.18",
+   "Market Price": "223.89",
+   "Premium/Discount": "0.71"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "224.39",
+   "Market Price": "224.87",
+   "Premium/Discount": "0.47"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "225.64",
+   "Market Price": "225.92",
+   "Premium/Discount": "0.28"
   }
  ]
 }

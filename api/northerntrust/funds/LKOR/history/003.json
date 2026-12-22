@@ -2,7 +2,7 @@
  "ticker": "LKOR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2823,
+ "totalRows": 2827,
  "headers": [
   "Date",
   "NAV",
@@ -4945,8 +4945,32 @@
   {
    "Date": "Dec 15 2026",
    "NAV": "39.12",
-   "Market Price": "39.13",
-   "Premium/Discount": "0.01"
+   "Market Price": "39.12",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "38.85",
+   "Market Price": "38.92",
+   "Premium/Discount": "0.06"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "38.69",
+   "Market Price": "38.79",
+   "Premium/Discount": "0.1"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "38.62",
+   "Market Price": "38.66",
+   "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "38.52",
+   "Market Price": "38.56",
+   "Premium/Discount": "0.04"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "TLTE",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3572,
+ "totalRows": 3577,
  "headers": [
   "Date",
   "NAV",
@@ -3441,6 +3441,36 @@
    "NAV": "65.73",
    "Market Price": "65.26",
    "Premium/Discount": "-0.46"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "64.63",
+   "Market Price": "64.46",
+   "Premium/Discount": "-0.17"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "64.79",
+   "Market Price": "65.76",
+   "Premium/Discount": "0.97"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "65.75",
+   "Market Price": "67.43",
+   "Premium/Discount": "1.68"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "64.62",
+   "Market Price": "65.53",
+   "Premium/Discount": "0.91"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "65.53",
+   "Market Price": "65.92",
+   "Premium/Discount": "0.39"
   }
  ]
 }

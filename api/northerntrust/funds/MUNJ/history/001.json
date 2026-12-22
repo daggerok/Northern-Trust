@@ -2,7 +2,7 @@
  "ticker": "MUNJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 77,
+ "totalRows": 82,
  "headers": [
   "Date",
   "NAV",
@@ -471,6 +471,36 @@
    "NAV": "99.23",
    "Market Price": "98.95",
    "Premium/Discount": "-0.28"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "99.21",
+   "Market Price": "99.02",
+   "Premium/Discount": "-0.19"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "99.26",
+   "Market Price": "99.05",
+   "Premium/Discount": "-0.21"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "99.24",
+   "Market Price": "99",
+   "Premium/Discount": "-0.24"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "99.01",
+   "Market Price": "98.83",
+   "Premium/Discount": "-0.18"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "98.96",
+   "Market Price": "98.78",
+   "Premium/Discount": "-0.18"
   }
  ]
 }

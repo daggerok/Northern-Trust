@@ -2,7 +2,7 @@
  "ticker": "LKOR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2823,
+ "totalRows": 2827,
  "headers": [
   "Date",
   "NAV",
