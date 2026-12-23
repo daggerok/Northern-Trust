@@ -31,23 +31,23 @@
   "net": 0.42
  },
  "nav": {
-  "display": "$225.64",
-  "value": 225.64,
-  "asOfDate": "Dec 21 2026"
+  "display": "$224.95",
+  "value": 224.95,
+  "asOfDate": "Dec 22 2026"
  },
  "marketPrice": {
-  "display": "$225.92",
-  "value": 225.92,
-  "asOfDate": "Dec 21 2026"
+  "display": "$225.27",
+  "value": 225.27,
+  "asOfDate": "Dec 22 2026"
  },
  "premiumDiscount": {
-  "display": "0.12%",
-  "value": 0.1245
+  "display": "0.14%",
+  "value": 0.1443
  },
  "aum": {
-  "display": "$112.82 M",
-  "value": 112821803.2,
-  "asOfDate": "Dec 21 2026",
+  "display": "$112.47 M",
+  "value": 112474738.99,
+  "asOfDate": "Dec 22 2026",
   "source": "etfs.ntam.northerntrust.com full-data CSV total net assets"
  },
  "yields": {
@@ -58,18 +58,18 @@
   "distributionRate": null,
   "secYield": 1.13,
   "secYieldText": "1.13%",
-  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 21 2026",
+  "secYieldKind": "SEC subsidized yield (official Northern Trust full-data CSV), as of Dec 22 2026",
   "unsubsidizedSecYield": 1.13
  },
  "returns": {
   "derivedFrom": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 21 2026",
+   "priceReturnsAsOf": "Dec 22 2026",
    "mo1": -4.46,
    "mo1Text": "-4.46%",
-   "qtd": -4.68,
-   "qtdText": "-4.68%",
+   "qtd": -4.98,
+   "qtdText": "-4.98%",
    "ytd": 11.64,
    "ytdText": "11.64%",
    "yr1": 13.39,
@@ -281,8 +281,8 @@
   ],
   "pageSize": 250,
   "totalRows": 817,
-  "asOfDate": "2026-12-21",
-  "asOf": "Dec 21 2026",
+  "asOfDate": "2026-12-22",
+  "asOf": "Dec 22 2026",
   "source": "etfs.ntam.northerntrust.com daily holdings CSV (full positions with CUSIP/ISIN/SEDOL identifiers)"
  },
  "history": {
@@ -292,8 +292,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2625,
-  "asOf": "Dec 21 2026",
+  "totalRows": 2626,
+  "asOf": "Dec 22 2026",
   "source": "etfs.ntam.northerntrust.com daily pricing JSON (NAV, market price and premium/discount since inception)"
  },
  "metrics": {

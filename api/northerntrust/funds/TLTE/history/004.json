@@ -2,7 +2,7 @@
  "ticker": "TLTE",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3577,
+ "totalRows": 3578,
  "headers": [
   "Date",
   "NAV",
@@ -3471,6 +3471,12 @@
    "NAV": "65.53",
    "Market Price": "65.92",
    "Premium/Discount": "0.39"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "64.85",
+   "Market Price": "65.22",
+   "Premium/Discount": "0.37"
   }
  ]
 }

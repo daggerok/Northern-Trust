@@ -2,7 +2,7 @@
  "ticker": "TIPC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 338,
+ "totalRows": 339,
  "headers": [
   "Date",
   "NAV",
@@ -2036,6 +2036,12 @@
    "Date": "Dec 21 2026",
    "NAV": "87.69",
    "Market Price": "87.77",
+   "Premium/Discount": "0.08"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "87.79",
+   "Market Price": "87.87",
    "Premium/Discount": "0.08"
   }
  ]

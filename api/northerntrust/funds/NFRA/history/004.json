@@ -2,7 +2,7 @@
  "ticker": "NFRA",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3320,
+ "totalRows": 3321,
  "headers": [
   "Date",
   "NAV",
@@ -1929,6 +1929,12 @@
    "NAV": "64.46",
    "Market Price": "64.54",
    "Premium/Discount": "0.07"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "64.8",
+   "Market Price": "64.88",
+   "Premium/Discount": "0.08"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "TAXS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 338,
+ "totalRows": 339,
  "headers": [
   "Date",
   "NAV",
@@ -2036,6 +2036,12 @@
    "Date": "Dec 21 2026",
    "NAV": "49.67",
    "Market Price": "49.67",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "49.61",
+   "Market Price": "49.61",
    "Premium/Discount": "0"
   }
  ]

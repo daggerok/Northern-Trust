@@ -2,7 +2,7 @@
  "ticker": "TIPA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 338,
+ "totalRows": 339,
  "headers": [
   "Date",
   "NAV",
@@ -2037,6 +2037,12 @@
    "NAV": "75.74",
    "Market Price": "75.78",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "75.82",
+   "Market Price": "75.85",
+   "Premium/Discount": "0.03"
   }
  ]
 }

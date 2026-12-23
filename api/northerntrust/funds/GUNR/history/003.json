@@ -2,7 +2,7 @@
  "ticker": "GUNR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3834,
+ "totalRows": 3835,
  "headers": [
   "Date",
   "NAV",

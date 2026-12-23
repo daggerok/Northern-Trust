@@ -2,7 +2,7 @@
  "ticker": "MUNJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 82,
+ "totalRows": 83,
  "headers": [
   "Date",
   "NAV",
@@ -501,6 +501,12 @@
    "NAV": "98.96",
    "Market Price": "98.78",
    "Premium/Discount": "-0.18"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "98.81",
+   "Market Price": "98.78",
+   "Premium/Discount": "-0.03"
   }
  ]
 }
