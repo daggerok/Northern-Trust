@@ -2,7 +2,7 @@
  "ticker": "QDEF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3523,
+ "totalRows": 3524,
  "headers": [
   "Date",
   "NAV",
@@ -3147,6 +3147,12 @@
    "NAV": "85.24",
    "Market Price": "85.19",
    "Premium/Discount": "-0.05"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "85.88",
+   "Market Price": "85.82",
+   "Premium/Discount": "-0.06"
   }
  ]
 }

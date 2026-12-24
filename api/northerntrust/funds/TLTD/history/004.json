@@ -2,7 +2,7 @@
  "ticker": "TLTD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3578,
+ "totalRows": 3579,
  "headers": [
   "Date",
   "NAV",
@@ -3477,6 +3477,12 @@
    "NAV": "95.37",
    "Market Price": "95.32",
    "Premium/Discount": "-0.04"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "95.67",
+   "Market Price": "96",
+   "Premium/Discount": "0.33"
   }
  ]
 }

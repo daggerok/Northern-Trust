@@ -2,7 +2,7 @@
  "ticker": "GQRE",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3301,
+ "totalRows": 3302,
  "headers": [
   "Date",
   "NAV",
@@ -1815,6 +1815,12 @@
    "NAV": "60.93",
    "Market Price": "61.15",
    "Premium/Discount": "0.22"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "61.29",
+   "Market Price": "61.56",
+   "Premium/Discount": "0.26"
   }
  ]
 }

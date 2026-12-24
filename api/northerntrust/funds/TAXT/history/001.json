@@ -2,7 +2,7 @@
  "ticker": "TAXT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 339,
+ "totalRows": 340,
  "headers": [
   "Date",
   "NAV",
@@ -2043,6 +2043,12 @@
    "NAV": "49.71",
    "Market Price": "49.78",
    "Premium/Discount": "0.07"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "49.75",
+   "Market Price": "49.85",
+   "Premium/Discount": "0.1"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "RAVI",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3569,
+ "totalRows": 3570,
  "headers": [
   "Date",
   "NAV",
@@ -3423,6 +3423,12 @@
    "NAV": "74.78",
    "Market Price": "74.79",
    "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "74.79",
+   "Market Price": "74.81",
+   "Premium/Discount": "0.02"
   }
  ]
 }
