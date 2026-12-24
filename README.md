@@ -61,7 +61,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; only for funds at least one year old, `null` otherwise
-- `dividendYield` - 12-month trailing yield or indicated yield (latest distribution x frequency / price)
+- `dividendYield` - 12-month trailing yield or indicated yield (regular distributions of a year / last close)
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`; it always travels with the yield it describes (see the table below)
 - `secYield` - 30-day SEC yield when published; an unpublished value is shown as unavailable, not as 0
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the Yahoo Finance daily closes since listing (chart API, split-adjusted, not dividend-adjusted; the published NAV and market price history is not split-adjusted), with the last close as the price. Read for every fund the run updates (none after the 25-minute soft deadline); a failed chart, or one that starts more than 31 days after the published history, keeps the published values; `null` (never `0`) when the history is too short:
@@ -95,7 +95,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 | `dividendYieldBasis` | Meaning for Northern Trust |
 | --- | --- |
 | `official-trailing-12m` | the `12-Month Dividend Yield` of the official full-data CSV |
-| `indicated` | estimate: latest distribution x inferred payments per year / market price, used when Northern Trust publishes no yield (also kept for a retained row that was stored as indicated) |
+| `indicated` | estimate: regular distributions of a year / last close, used when Northern Trust publishes no yield (also kept for a retained row that was stored as indicated) |
 | `official-other` | a published yield stored without a known definition (legacy rows only) |
 | `official-distribution-rate`, `computed-trailing-12m` | part of the shared standard, not used by this feed |
 
