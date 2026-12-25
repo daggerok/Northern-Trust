@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:29:46Z",
+ "generatedAt": "2026-12-25T21:28:24Z",
  "source": {
   "provider": "Northern Trust Asset Management (US ETFs)",
   "market": "us",
@@ -3234,7 +3234,7 @@
     "sigmaFromMean60d": 2.05,
     "high60d": 66.03,
     "low60d": 62.21,
-    "dividendRate": 1.217,
+    "dividendRate": 1.313,
     "dividendGrowth": 101,
     "dividendGrowth3y": 46.62,
     "dividendGrowth5y": 24.89,
@@ -6658,7 +6658,7 @@
     "beta1ySpy": 1.36,
     "corr1ySpy": 0.8,
     "upCapture3ySpy": 80.15,
-    "downCapture3ySpy": 73.69,
+    "downCapture3ySpy": 73.68,
     "relStrength3mSpy": -10.62,
     "stressReturnSpy": -17.04,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
