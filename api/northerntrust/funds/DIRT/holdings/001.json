@@ -2,7 +2,7 @@
  "ticker": "DIRT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 47,
+ "totalRows": 51,
  "headers": [
   "Name",
   "Ticker",
@@ -17,161 +17,161 @@
    "Name": "CHINA NORTHERN RARE EARTH GROUP HIGH-TECH CO LTD",
    "Ticker": "-",
    "Identifier": "CNE000000T18",
-   "Weight": "15.6259",
-   "Market Value": "253807.03",
-   "Shares Held": "48500",
+   "Weight": "15.5603",
+   "Market Value": "253154.57",
+   "Shares Held": "48700",
    "Asset Category": "Materials"
   },
   {
    "Name": "LYNAS RARE EARTHS LTD COMMON STOCK AUD 0",
    "Ticker": "-",
    "Identifier": "AU000000LYC6",
-   "Weight": "13.6994",
-   "Market Value": "222515.56",
-   "Shares Held": "21015",
+   "Weight": "13.6226",
+   "Market Value": "221630.01",
+   "Shares Held": "21105",
    "Asset Category": "Materials"
   },
   {
    "Name": "MP MATERIALS CORP COMMON STOCK USD 0.0001",
    "Ticker": "MP",
    "Identifier": "553368101",
-   "Weight": "8.5427",
-   "Market Value": "138756.96",
-   "Shares Held": "3462",
+   "Weight": "8.8744",
+   "Market Value": "144379.44",
+   "Shares Held": "3474",
    "Asset Category": "Materials"
   },
   {
    "Name": "CHINA RARE EARTH RESOURCES AND TECHNOLOGY CO LTD",
    "Ticker": "-",
    "Identifier": "CNE000000WS2",
-   "Weight": "5.8432",
-   "Market Value": "94909.29",
-   "Shares Held": "14800",
+   "Weight": "5.6134",
+   "Market Value": "91325.53",
+   "Shares Held": "14900",
    "Asset Category": "Materials"
   },
   {
    "Name": "TDK CORP COMMON STOCK JPY",
    "Ticker": "-",
    "Identifier": "JP3538800008",
-   "Weight": "4.445",
-   "Market Value": "72199.48",
+   "Weight": "4.6471",
+   "Market Value": "75604.19",
    "Shares Held": "4600",
    "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "SHIN-ETSU CHEMICAL CO LTD COMMON STOCK JPY",
-   "Ticker": "-",
-   "Identifier": "JP3371200001",
-   "Weight": "4.1922",
-   "Market Value": "68093.25",
-   "Shares Held": "2000",
-   "Asset Category": "Materials"
   },
   {
    "Name": "JL MAG RARE-EARTH CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE100003G83",
-   "Weight": "4.0965",
-   "Market Value": "66538.96",
+   "Weight": "4.2129",
+   "Market Value": "68541.26",
    "Shares Held": "17300",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "SHIN-ETSU CHEMICAL CO LTD COMMON STOCK JPY",
+   "Ticker": "-",
+   "Identifier": "JP3371200001",
+   "Weight": "4.1828",
+   "Market Value": "68051.48",
+   "Shares Held": "2000",
+   "Asset Category": "Materials"
   },
   {
    "Name": "SHENGHE RESOURCES HOLDING CO LTD COMMON STOCK CNY",
    "Ticker": "-",
    "Identifier": "CNE000001DZ5",
-   "Weight": "3.7569",
-   "Market Value": "61023.21",
-   "Shares Held": "28200",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "CHINA RARE EARTH NONFERROUS METALS CO LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "CNE0000012R1",
-   "Weight": "3.4901",
-   "Market Value": "56689.06",
-   "Shares Held": "6800",
+   "Weight": "3.7311",
+   "Market Value": "60701.83",
+   "Shares Held": "28500",
    "Asset Category": "Materials"
   },
   {
    "Name": "BEIJING ZHONG KE SAN HUAN HIGH-TECH CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "CNE000001261",
-   "Weight": "3.3991",
-   "Market Value": "55210.54",
-   "Shares Held": "39300",
+   "Weight": "3.5266",
+   "Market Value": "57374.98",
+   "Shares Held": "39600",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "CHINA RARE EARTH NONFERROUS METALS CO LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "CNE0000012R1",
+   "Weight": "3.3795",
+   "Market Value": "54981.37",
+   "Shares Held": "6800",
+   "Asset Category": "Materials"
   },
   {
    "Name": "NINGBO YUNSHENG CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE000001584",
-   "Weight": "3.0788",
-   "Market Value": "50009.02",
-   "Shares Held": "33600",
+   "Weight": "3.1967",
+   "Market Value": "52008.65",
+   "Shares Held": "33900",
    "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "SUNRISE ENERGY METALS LTD COMMON STOCK AUD 0",
-   "Ticker": "-",
-   "Identifier": "AU0000143729",
-   "Weight": "2.9443",
-   "Market Value": "47823.05",
-   "Shares Held": "4212",
-   "Asset Category": "Materials"
   },
   {
    "Name": "USA RARE EARTH INC COMMON STOCK USD 0.0001",
    "Ticker": "USAR",
    "Identifier": "91733P107",
-   "Weight": "2.9185",
-   "Market Value": "47403.9",
+   "Weight": "3.0514",
+   "Market Value": "49643.78",
    "Shares Held": "8145",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "SUNRISE ENERGY METALS LTD COMMON STOCK AUD 0",
+   "Ticker": "-",
+   "Identifier": "AU0000143729",
+   "Weight": "2.7896",
+   "Market Value": "45384.64",
+   "Shares Held": "4212",
    "Asset Category": "Materials"
   },
   {
    "Name": "INNER MONGOLIA BAOTOU STEEL UNION CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "CNE0000017H1",
-   "Weight": "2.5703",
-   "Market Value": "41748.6",
-   "Shares Held": "149700",
+   "Weight": "2.5632",
+   "Market Value": "41701.22",
+   "Shares Held": "150600",
    "Asset Category": "Materials"
   },
   {
    "Name": "YANTAI ZHENGHAI MAGNETIC MATERIAL CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "CNE100001385",
-   "Weight": "1.9065",
-   "Market Value": "30967.51",
+   "Weight": "2.0336",
+   "Market Value": "33084.37",
    "Shares Held": "14400",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "NEO PERFORMANCE MATERIALS INC COMMON STOCK CAD",
-   "Ticker": "-",
-   "Identifier": "CA64046G1063",
-   "Weight": "1.8311",
-   "Market Value": "29742.67",
-   "Shares Held": "1446",
-   "Asset Category": "Materials"
   },
   {
    "Name": "INNUOVO TECHNOLOGY CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE000000SL5",
-   "Weight": "1.6954",
-   "Market Value": "27537.27",
+   "Weight": "1.788",
+   "Market Value": "29088.92",
    "Shares Held": "18300",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "NEO PERFORMANCE MATERIALS INC COMMON STOCK CAD",
+   "Ticker": "-",
+   "Identifier": "CA64046G1063",
+   "Weight": "1.7347",
+   "Market Value": "28221.52",
+   "Shares Held": "1446",
+   "Asset Category": "Materials"
   },
   {
    "Name": "JIANGSU HUAHONG TECHNOLOGY STOCK CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "CNE1000019V6",
-   "Weight": "1.6331",
-   "Market Value": "26526.58",
+   "Weight": "1.6648",
+   "Market Value": "27084.91",
    "Shares Held": "14700",
    "Asset Category": "Industrials"
   },
@@ -179,8 +179,8 @@
    "Name": "MITSUI KINZOKU CO LTD COMMON STOCK JPY",
    "Ticker": "-",
    "Identifier": "JP3888400003",
-   "Weight": "1.5477",
-   "Market Value": "25138.49",
+   "Weight": "1.5633",
+   "Market Value": "25433.19",
    "Shares Held": "3300",
    "Asset Category": "Materials"
   },
@@ -188,8 +188,8 @@
    "Name": "XIAMEN TUNGSTEN CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE000001D15",
-   "Weight": "1.4733",
-   "Market Value": "23929.85",
+   "Weight": "1.4433",
+   "Market Value": "23482.06",
    "Shares Held": "4700",
    "Asset Category": "Materials"
   },
@@ -197,35 +197,35 @@
    "Name": "UMICORE SA COMMON STOCK EUR 0",
    "Ticker": "-",
    "Identifier": "BE0974320526",
-   "Weight": "1.2804",
-   "Market Value": "20797.2",
-   "Shares Held": "1092",
+   "Weight": "1.3211",
+   "Market Value": "21492.52",
+   "Shares Held": "1110",
    "Asset Category": "Materials"
-  },
-  {
-   "Name": "CHENGDU GALAXY MAGNETS CO LTD COMMON STOCK CNY 1",
-   "Ticker": "-",
-   "Identifier": "CNE100000VD5",
-   "Weight": "0.9815",
-   "Market Value": "15941.9",
-   "Shares Held": "4800",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "GRINM ADVANCED MATERIALS CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE000000YF5",
-   "Weight": "0.9775",
-   "Market Value": "15876.73",
+   "Weight": "0.9864",
+   "Market Value": "16047.21",
    "Shares Held": "2900",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "CHENGDU GALAXY MAGNETS CO LTD COMMON STOCK CNY 1",
+   "Ticker": "-",
+   "Identifier": "CNE100000VD5",
+   "Weight": "0.9689",
+   "Market Value": "15762.67",
+   "Shares Held": "4800",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "METEORIC RESOURCES LTD COMMON STOCK AUD 0",
    "Ticker": "-",
    "Identifier": "AU000000MEI3",
-   "Weight": "0.9248",
-   "Market Value": "15020.82",
+   "Weight": "0.9113",
+   "Market Value": "14826.67",
    "Shares Held": "81234",
    "Asset Category": "Materials"
   },
@@ -233,44 +233,35 @@
    "Name": "ARAFURA RARE EARTHS LTD COMMON STOCK AUD 0",
    "Ticker": "-",
    "Identifier": "AU000000ARU5",
-   "Weight": "0.8408",
-   "Market Value": "13656.14",
+   "Weight": "0.8734",
+   "Market Value": "14210.35",
    "Shares Held": "150345",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "CASH",
-   "Ticker": "-",
-   "Identifier": "-",
-   "Weight": "0.7243",
-   "Market Value": "11765",
-   "Shares Held": "11765",
-   "Asset Category": "Cash/and or Derivatives"
-  },
-  {
-   "Name": "SOLVAY SA COMMON STOCK EUR 15",
-   "Ticker": "-",
-   "Identifier": "BE0003470755",
-   "Weight": "0.6713",
-   "Market Value": "10902.99",
-   "Shares Held": "402",
    "Asset Category": "Materials"
   },
   {
    "Name": "CRITICAL METALS CORP COMMON STOCK USD 0.001",
    "Ticker": "CRML",
    "Identifier": "G2662B103",
-   "Weight": "0.6474",
-   "Market Value": "10514.88",
-   "Shares Held": "3651",
+   "Weight": "0.6923",
+   "Market Value": "11263.14",
+   "Shares Held": "3831",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "SOLVAY SA COMMON STOCK EUR 15",
+   "Ticker": "-",
+   "Identifier": "BE0003470755",
+   "Weight": "0.676",
+   "Market Value": "10997.97",
+   "Shares Held": "402",
    "Asset Category": "Materials"
   },
   {
    "Name": "ILUKA RESOURCES LTD COMMON STOCK AUD 0",
    "Ticker": "-",
    "Identifier": "AU000000ILU1",
-   "Weight": "0.6354",
-   "Market Value": "10320.51",
+   "Weight": "0.6227",
+   "Market Value": "10130.84",
    "Shares Held": "2436",
    "Asset Category": "Materials"
   },
@@ -278,8 +269,8 @@
    "Name": "LINDIAN RESOURCES LTD COMMON STOCK AUD 0",
    "Ticker": "-",
    "Identifier": "AU000000LIN6",
-   "Weight": "0.6108",
-   "Market Value": "9921.58",
+   "Weight": "0.5952",
+   "Market Value": "9683.41",
    "Shares Held": "43692",
    "Asset Category": "Materials"
   },
@@ -287,89 +278,89 @@
    "Name": "ENERGY FUELS INC/CANADA COMMON STOCK CAD 0",
    "Ticker": "UUUU",
    "Identifier": "292671708",
-   "Weight": "0.5734",
-   "Market Value": "9314.1",
+   "Weight": "0.59",
+   "Market Value": "9598.5",
    "Shares Held": "1422",
    "Asset Category": "Energy"
-  },
-  {
-   "Name": "REALLOYS INC COMMON STOCK USD 0.001",
-   "Ticker": "ALOY",
-   "Identifier": "75606V101",
-   "Weight": "0.459",
-   "Market Value": "7455.24",
-   "Shares Held": "1593",
-   "Asset Category": "Materials"
   },
   {
    "Name": "VIRIDIS MINING AND MINERALS LTD COMMON STOCK AUD",
    "Ticker": "-",
    "Identifier": "AU0000190829",
-   "Weight": "0.4488",
-   "Market Value": "7289.19",
-   "Shares Held": "3984",
+   "Weight": "0.5047",
+   "Market Value": "8211.75",
+   "Shares Held": "4344",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "REALLOYS INC COMMON STOCK USD 0.001",
+   "Ticker": "ALOY",
+   "Identifier": "75606V101",
+   "Weight": "0.4873",
+   "Market Value": "7927.92",
+   "Shares Held": "1716",
    "Asset Category": "Materials"
   },
   {
    "Name": "BRAZILIAN RARE EARTHS LTD COMMON STOCK AUD",
    "Ticker": "-",
    "Identifier": "AU0000305815",
-   "Weight": "0.4091",
-   "Market Value": "6645.17",
+   "Weight": "0.4266",
+   "Market Value": "6941.11",
    "Shares Held": "4512",
    "Asset Category": "Materials"
   },
   {
-   "Name": "CHINESE RENMINBI (YUAN)",
+   "Name": "CASH",
    "Ticker": "-",
    "Identifier": "-",
-   "Weight": "0.2889",
-   "Market Value": "4692.59",
-   "Shares Held": "31465",
+   "Weight": "0.2609",
+   "Market Value": "4244.69",
+   "Shares Held": "4245",
    "Asset Category": "Cash/and or Derivatives"
   },
   {
-   "Name": "EVOLUTION METALS & TECHNOLOGIES CORP COMMON STOCK",
-   "Ticker": "EMAT",
-   "Identifier": "30054B107",
-   "Weight": "0.1235",
-   "Market Value": "2005.8",
-   "Shares Held": "2712",
-   "Asset Category": "Materials"
+   "Name": "SANCHUAN WISDOM TECHNOLOGY CO LTD COMMON STOCK CNY",
+   "Ticker": "-",
+   "Identifier": "CNE100000MP8",
+   "Weight": "0.1345",
+   "Market Value": "2187.66",
+   "Shares Held": "3600",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "PT TIMAH PERSERO TBK COMMON STOCK IDR 50",
    "Ticker": "-",
    "Identifier": "ID1000111800",
-   "Weight": "0.1208",
+   "Weight": "0.1206",
    "Market Value": "1962.66",
    "Shares Held": "12600",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "EVOLUTION METALS & TECHNOLOGIES CORP COMMON STOCK",
+   "Ticker": "EMAT",
+   "Identifier": "30054B107",
+   "Weight": "0.1159",
+   "Market Value": "1886.2",
+   "Shares Held": "2712",
    "Asset Category": "Materials"
   },
   {
    "Name": "RAMACO RESOURCES INC COMMON STOCK USD",
    "Ticker": "METC",
    "Identifier": "75134P600",
-   "Weight": "0.1124",
-   "Market Value": "1825.2",
+   "Weight": "0.1142",
+   "Market Value": "1857.6",
    "Shares Held": "270",
    "Asset Category": "Materials"
-  },
-  {
-   "Name": "SANCHUAN WISDOM TECHNOLOGY CO LTD COMMON STOCK CNY",
-   "Ticker": "-",
-   "Identifier": "CNE100000MP8",
-   "Weight": "0.1029",
-   "Market Value": "1671.05",
-   "Shares Held": "2700",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "SINOSTEEL NEW MATERIALS CO LTD COMMON STOCK CNY 1",
    "Ticker": "-",
    "Identifier": "CNE000001N88",
-   "Weight": "0.1001",
-   "Market Value": "1626.31",
+   "Weight": "0.1014",
+   "Market Value": "1650.18",
    "Shares Held": "1500",
    "Asset Category": "Materials"
   },
@@ -377,8 +368,8 @@
    "Name": "NIOCORP DEVELOPMENTS LTD COMMON STOCK USD 0",
    "Ticker": "NB",
    "Identifier": "654484609",
-   "Weight": "0.0991",
-   "Market Value": "1609.65",
+   "Weight": "0.0997",
+   "Market Value": "1622.79",
    "Shares Held": "657",
    "Asset Category": "Materials"
   },
@@ -386,18 +377,45 @@
    "Name": "IDAHO STRATEGIC RESOURCES INC COMMON STOCK USD 0.1",
    "Ticker": "IDR",
    "Identifier": "645827205",
-   "Weight": "0.0982",
-   "Market Value": "1594.26",
+   "Weight": "0.0965",
+   "Market Value": "1569.78",
    "Shares Held": "102",
    "Asset Category": "Materials"
+  },
+  {
+   "Name": "AUSTRALIAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "0.0962",
+   "Market Value": "1564.44",
+   "Shares Held": "2400",
+   "Asset Category": "Cash/and or Derivatives"
   },
   {
    "Name": "CANADIAN DOLLAR",
    "Ticker": "-",
    "Identifier": "-",
    "Weight": "0.0477",
-   "Market Value": "774",
+   "Market Value": "776.64",
    "Shares Held": "1114",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "CHINESE RENMINBI (YUAN)",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "0.0412",
+   "Market Value": "670.49",
+   "Shares Held": "4480",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "EURO DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "0.0237",
+   "Market Value": "385.33",
+   "Shares Held": "360",
    "Asset Category": "Cash/and or Derivatives"
   },
   {
@@ -405,7 +423,7 @@
    "Ticker": "-",
    "Identifier": "-",
    "Weight": "0.0184",
-   "Market Value": "299.5",
+   "Market Value": "299.37",
    "Shares Held": "48496",
    "Asset Category": "Cash/and or Derivatives"
   },
@@ -413,8 +431,8 @@
    "Name": "AUSTRALIAN DOLLAR",
    "Ticker": "-",
    "Identifier": "-",
-   "Weight": "0.0129",
-   "Market Value": "210.17",
+   "Weight": "0.013",
+   "Market Value": "211.15",
    "Shares Held": "324",
    "Asset Category": "Cash/and or Derivatives"
   },
@@ -423,7 +441,7 @@
    "Ticker": "-",
    "Identifier": "-",
    "Weight": "0.0008",
-   "Market Value": "13.55",
+   "Market Value": "13.59",
    "Shares Held": "13",
    "Asset Category": "Cash/and or Derivatives"
   },
@@ -434,6 +452,24 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "-1",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "EURO DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0237",
+   "Market Value": "-385.16",
+   "Shares Held": "-385",
+   "Asset Category": "Cash/and or Derivatives"
+  },
+  {
+   "Name": "AUSTRALIAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0962",
+   "Market Value": "-1564.68",
+   "Shares Held": "-1565",
    "Asset Category": "Cash/and or Derivatives"
   }
  ]

@@ -2,7 +2,7 @@
  "ticker": "HYGV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2121,
+ "totalRows": 2122,
  "headers": [
   "Date",
   "NAV",
