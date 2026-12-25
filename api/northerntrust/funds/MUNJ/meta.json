@@ -36,9 +36,9 @@
   "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$98.53",
-  "value": 98.53,
-  "asOfDate": "Dec 23 2026"
+  "display": "$98.64",
+  "value": 98.6449,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "-0.30%",
@@ -155,6 +155,26 @@
   "secYield": 2.76,
   "secYieldText": "2.76%",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns; performanceAsOf is the last history date (null when the fund has no return yet)",
-  "performanceAsOf": null
+  "performanceAsOf": null,
+  "week52Low": 97.945,
+  "week52High": 99.92,
+  "range52w": 35.44,
+  "range52wClose": 98.6449,
+  "range52wAsOf": "2026-12-24",
+  "range52wSince": "2026-09-30",
+  "range52wBasis": "Close",
+  "pctFrom52wHigh": -1.28,
+  "athPrice": 99.92,
+  "athDate": "2026-11-09",
+  "athBasis": "daily closes since 2026-09-30",
+  "pctFromAth": -1.28,
+  "sigmaFromMean60d": -0.87,
+  "high60d": 99.92,
+  "low60d": 97.945,
+  "stressReturnSpy": 1.42,
+  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+  "stressReturnQqq": 1.54,
+  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+  "benchmarkAsOf": "2026-12-24"
  }
 }

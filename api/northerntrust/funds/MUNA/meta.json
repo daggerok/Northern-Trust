@@ -36,9 +36,9 @@
   "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$78.13",
-  "value": 78.13,
-  "asOfDate": "Dec 23 2026"
+  "display": "$78.16",
+  "value": 78.16,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "0.07%",
@@ -208,6 +208,37 @@
   "secYield": 2.8,
   "secYieldText": "2.80%",
   "returnsBasis": "official Northern Trust NAV total returns (funds-list JSON + full-data CSV), any missing figure filled from the daily NAV history with distributions reinvested (performanceAsOf is the official month-end table date, filled periods end at returns.monthEnd.priceReturnsAsOf)",
-  "performanceAsOf": "2026-11-30"
+  "performanceAsOf": "2026-11-30",
+  "week52Low": 78.13,
+  "week52High": 101.04,
+  "range52w": 0.13,
+  "range52wClose": 78.16,
+  "range52wAsOf": "2026-12-24",
+  "range52wSince": null,
+  "range52wBasis": "Close",
+  "pctFrom52wHigh": -22.64,
+  "athPrice": 101.04,
+  "athDate": "2026-06-11",
+  "athBasis": "daily closes since 2025-08-19",
+  "pctFromAth": -22.64,
+  "volatility1y": 23.87,
+  "sigmaFromMean60d": -3.29,
+  "high60d": 100.095,
+  "low60d": 78.13,
+  "perf1y": -21.77,
+  "maxDrawdown1y": -2.07,
+  "vsSpy1y": -6.75,
+  "beta1ySpy": 0.02,
+  "corr1ySpy": 0.12,
+  "relStrength3mSpy": -16.61,
+  "stressReturnSpy": 1.12,
+  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+  "vsQqq1y": -8.03,
+  "beta1yQqq": 0.01,
+  "corr1yQqq": 0.1,
+  "relStrength3mQqq": -12.1,
+  "stressReturnQqq": 1.17,
+  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+  "benchmarkAsOf": "2026-12-24"
  }
 }
