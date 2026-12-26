@@ -1,10 +1,11 @@
 #!/usr/bin/env bun
 // Bun provides Node-compatible fs/promises and process globals for this script.
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { appendFile, mkdir, readFile, readdir, rm, rename, writeFile, readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +97,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +284,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -391,7 +392,7 @@ const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json'
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
 const SEC_UA_DEFAULT = '';
 
-let API_ROOT = new URL('../api/northerntrust/', import.meta.url);
+let API_ROOT = new URL('../api/northerntrust/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -1233,7 +1234,7 @@ export function parseNorthernTrustCatalog(html: string): CatalogFund[] {
     });
   }
   if (!funds.size) throw new Error('Northern Trust catalog: no ETF rows');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 export const HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Market Value', 'Shares Held', 'Asset Category'];
 export const BOND_SHEET_HEADERS = [...HOLDINGS_HEADERS, 'Coupon', 'Maturity'];
@@ -1533,7 +1534,7 @@ export function parseNorthernTrustFacts(allCsv: string, etfCharts: JsonRecord | 
   if (!Array.from(facts.values()).some((value) => value !== '')) throw new Error(`${ticker}: full-data CSV has no Fund Facts or Pricing values`);
   const get = (key: string): string => facts.get(key) ?? '';
   const prefixed = (prefix: string): string => {
-    for (const [key, value] of facts) if (key.startsWith(prefix)) return value;
+    for (const [key, value] of Array.from(facts)) if (key.startsWith(prefix)) return value;
     return '';
   };
   const relatedIndex = cleanText(get('Related Index'));
@@ -1615,7 +1616,7 @@ export function parseNorthernTrustPricing(payload: unknown, ticker: string): His
       premiumDiscount: numberOrNull(raw?.PREMIUM_DISCOUNT),
     });
   }
-  return [...byDate.values()]
+  return Array.from(byDate.values())
     .filter((point) => point.nav !== null || point.marketPrice !== null)
     .sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -3008,11 +3009,11 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   const live = catalog.size ? Array.from(catalog.keys()) : null;
   const previousRows = Array.from(previousIndex.values());
   if (!catalog.size) {
-    for (const [ticker, row] of previousIndex) catalog.set(ticker, catalogFundFromIndex(ticker, row));
+    for (const [ticker, row] of Array.from(previousIndex)) catalog.set(ticker, catalogFundFromIndex(ticker, row));
   } else {
     // Funds with published data that disappeared from the download keep their published row (the
     // updater never deletes on a suspiciously small catalog).
-    for (const [ticker, row] of previousIndex) {
+    for (const [ticker, row] of Array.from(previousIndex)) {
       if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, catalogFundFromIndex(ticker, row));
     }
   }
@@ -3023,7 +3024,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   // feed: the SEC registrant tables also list every Northern Funds mutual fund class, which must never enter the ETF
   // feed. New ETFs arrive with the next good catalog.
 
-  const universe = [...catalog.values()].sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
+  const universe = Array.from(catalog.values()).sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
   if (!universe.length) {
     console.log(
       '[ done      ] nothing to do: etfs.ntam.northerntrust.com is unreachable and the published ' +
@@ -3345,7 +3346,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 // Legacy environment spellings that keep working next to `NORTHERNTRUST_<KEY>` and `<KEY>`.
 const CONTROL_ALIASES: Record<string, string[]> = {
@@ -3432,8 +3433,8 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   await runUpdater(readConfig(controls));
 }
 
-if ((import.meta as { main?: boolean }).main) {
-  await main().catch((error) => {
+if (require.main === module) {
+  main().catch((error) => {
     console.error(error instanceof Error ? error.stack : String(error));
     process.exitCode = 1;
   });
