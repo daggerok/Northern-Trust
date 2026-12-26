@@ -117,7 +117,7 @@ afterEach(() => {
   configureFetchForTests({ timeoutMs: 45_000, sleepMs: 0, lanes: 1, deadlineMs: 25 * 60_000 });
 });
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const configFile = (): Record<string, string> => JSON.parse(read('scripts/update-data.config.json'));
 const escapeAttr = (value: unknown): string => JSON.stringify(value).replace(/"/g, '&#34;');
 
@@ -610,7 +610,7 @@ function mockFacts(fund: MockFund): string {
 function mockPricing(fund: MockFund): unknown[] {
   const rows: unknown[] = [];
   const add = (date: string, nav: number) => rows.push({ TICKER: fund.ticker, AS_OF_DATE: date, NET_ASSET_VALUE: String(nav), CLOSING_MARKET_PRICE: String(nav + 0.01), PREMIUM_DISCOUNT: '0.01' });
-  if (!fund.young) for (const [i, year] of [2019, 2020, 2021, 2022, 2023, 2024, 2025].entries()) add(`01/02/${year}`, 30 + i * 3);
+  if (!fund.young) for (const [i, year] of Array.from([2019, 2020, 2021, 2022, 2023, 2024, 2025].entries())) add(`01/02/${year}`, 30 + i * 3);
   for (let day = 10; day <= 25; day++) add(`09/${String(day).padStart(2, '0')}/2026`, 90 + (day - 10) * 0.1);
   return rows;
 }
