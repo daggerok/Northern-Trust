@@ -1,0 +1,41 @@
+{
+ "ticker": "TXCA",
+ "page": 3,
+ "pageSize": 250,
+ "totalRows": 502,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Asset Category",
+  "Coupon",
+  "Maturity"
+ ],
+ "rows": [
+  {
+   "Name": "CALIFORNIA ST VAR PURP GO BDS 17/SEP/2019",
+   "Ticker": "-",
+   "Identifier": "13063DQN1",
+   "Weight": "0.0337",
+   "Market Value": "5100.85",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "4",
+   "Maturity": "Oct 01 2029"
+  },
+  {
+   "Name": "GLENDALE CALIF CMNTY COLLEGE DIST GO BDS A",
+   "Ticker": "-",
+   "Identifier": "378394GX2",
+   "Weight": "0.0335",
+   "Market Value": "5070.63",
+   "Shares Held": "5000",
+   "Asset Category": "-",
+   "Coupon": "5.25",
+   "Maturity": "Aug 01 2041"
+  }
+ ]
+}

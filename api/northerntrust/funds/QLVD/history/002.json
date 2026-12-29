@@ -2,7 +2,7 @@
  "ticker": "QLVD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1873,
+ "totalRows": 1874,
  "headers": [
   "Date",
   "NAV",
@@ -5247,6 +5247,12 @@
    "NAV": "34.29",
    "Market Price": "34.4",
    "Premium/Discount": "0.11"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "34.29",
+   "Market Price": "34.37",
+   "Premium/Discount": "0.08"
   }
  ]
 }
