@@ -2079,7 +2079,7 @@
    "Weight": "0.0004",
    "Market Value": "374.96",
    "Shares Held": "376",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "3",
    "Maturity": "Feb 01 2027"
   },
@@ -2090,7 +2090,7 @@
    "Weight": "0.0002",
    "Market Value": "214.1",
    "Shares Held": "215",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "3",
    "Maturity": "Jan 01 2027"
   },
@@ -2101,7 +2101,7 @@
    "Weight": "0.0001",
    "Market Value": "104.97",
    "Shares Held": "105",
-   "Asset Category": "-",
+   "Asset Category": "Mortgage Backed",
    "Coupon": "3",
    "Maturity": "Jan 01 2027"
   },
