@@ -55,7 +55,7 @@
    "Weight": "0.1133",
    "Market Value": "32569",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "3.55",
    "Maturity": "Sep 02 2050"
   },
@@ -374,7 +374,7 @@
    "Weight": "0.1016",
    "Market Value": "29226",
    "Shares Held": "50000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "2.85",
    "Maturity": "Oct 15 2050"
   },
