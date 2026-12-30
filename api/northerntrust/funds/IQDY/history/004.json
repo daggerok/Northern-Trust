@@ -2,7 +2,7 @@
  "ticker": "IQDY",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3447,
+ "totalRows": 3448,
  "headers": [
   "Date",
   "NAV",
@@ -2691,6 +2691,12 @@
    "NAV": "38.13",
    "Market Price": "38.37",
    "Premium/Discount": "0.24"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "38.41",
+   "Market Price": "38.3",
+   "Premium/Discount": "-0.11"
   }
  ]
 }

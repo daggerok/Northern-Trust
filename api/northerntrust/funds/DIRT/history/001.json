@@ -2,7 +2,7 @@
  "ticker": "DIRT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 11,
+ "totalRows": 12,
  "headers": [
   "Date",
   "NAV",
@@ -75,6 +75,12 @@
    "NAV": "27.79",
    "Market Price": "28.06",
    "Premium/Discount": "0.27"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "28.25",
+   "Market Price": "28.13",
+   "Premium/Discount": "-0.11"
   }
  ]
 }
