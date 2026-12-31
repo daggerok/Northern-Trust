@@ -1661,7 +1661,7 @@
    "Weight": "0.1725",
    "Market Value": "1438200",
    "Shares Held": "1500000",
-   "Asset Category": "-",
+   "Asset Category": "Technology Telecomm & Media",
    "Coupon": "9.25",
    "Maturity": "Apr 01 2032"
   },
@@ -1870,7 +1870,7 @@
    "Weight": "0.1621",
    "Market Value": "1351226",
    "Shares Held": "1450000",
-   "Asset Category": "-",
+   "Asset Category": "Industrial",
    "Coupon": "6",
    "Maturity": "May 01 2032"
   },
@@ -2563,7 +2563,7 @@
    "Weight": "0.136",
    "Market Value": "1133486",
    "Shares Held": "1150000",
-   "Asset Category": "-",
+   "Asset Category": "Consumer",
    "Coupon": "6.25",
    "Maturity": "Sep 15 2034"
   },

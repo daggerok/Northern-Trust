@@ -66,7 +66,7 @@
    "Weight": "0.1251",
    "Market Value": "1042912.5",
    "Shares Held": "1050000",
-   "Asset Category": "-",
+   "Asset Category": "Industrial",
    "Coupon": "7",
    "Maturity": "Apr 01 2031"
   },
@@ -1067,7 +1067,7 @@
    "Weight": "0.0999",
    "Market Value": "833040",
    "Shares Held": "900000",
-   "Asset Category": "-",
+   "Asset Category": "Industrial",
    "Coupon": "6.375",
    "Maturity": "Mar 01 2034"
   },
@@ -2695,7 +2695,7 @@
    "Weight": "0.0639",
    "Market Value": "532367",
    "Shares Held": "550000",
-   "Asset Category": "-",
+   "Asset Category": "Financials",
    "Coupon": "4.875",
    "Maturity": "Mar 15 2028"
   },
