@@ -2,7 +2,7 @@
  "ticker": "MUNF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 87,
+ "totalRows": 88,
  "headers": [
   "Date",
   "NAV",
@@ -531,6 +531,12 @@
    "NAV": "98.55",
    "Market Price": "98.54",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "98.85",
+   "Market Price": "98.54",
+   "Premium/Discount": "-0.31"
   }
  ]
 }

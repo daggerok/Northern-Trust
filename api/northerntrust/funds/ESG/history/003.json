@@ -2,7 +2,7 @@
  "ticker": "ESG",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2630,
+ "totalRows": 2631,
  "headers": [
   "Date",
   "NAV",
@@ -3789,6 +3789,12 @@
    "NAV": "176.61",
    "Market Price": "176.6",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "175.32",
+   "Market Price": "176.6",
+   "Premium/Discount": "1.28"
   }
  ]
 }
