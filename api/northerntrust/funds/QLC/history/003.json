@@ -2,7 +2,7 @@
  "ticker": "QLC",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2830,
+ "totalRows": 2834,
  "headers": [
   "Date",
   "NAV",
@@ -4988,6 +4988,30 @@
    "Date": "Dec 24 2026",
    "NAV": "86.11",
    "Market Price": "86.05",
+   "Premium/Discount": "-0.06"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "86.02",
+   "Market Price": "86",
+   "Premium/Discount": "-0.02"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "85.72",
+   "Market Price": "85.75",
+   "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "84.91",
+   "Market Price": "85.75",
+   "Premium/Discount": "0.84"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "84.24",
+   "Market Price": "84.18",
    "Premium/Discount": "-0.06"
   }
  ]

@@ -2,7 +2,7 @@
  "ticker": "TIPA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 341,
+ "totalRows": 345,
  "headers": [
   "Date",
   "NAV",
@@ -2055,6 +2055,30 @@
    "NAV": "75.79",
    "Market Price": "75.84",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "75.85",
+   "Market Price": "75.87",
+   "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "75.81",
+   "Market Price": "75.86",
+   "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "75.81",
+   "Market Price": "75.86",
+   "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "75.74",
+   "Market Price": "75.72",
+   "Premium/Discount": "-0.02"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "TXNY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 66,
+ "totalRows": 70,
  "headers": [
   "Date",
   "NAV",
@@ -405,6 +405,30 @@
    "NAV": "50.38",
    "Market Price": "50.42",
    "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "50.52",
+   "Market Price": "50.54",
+   "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "50.65",
+   "Market Price": "50.69",
+   "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "50.81",
+   "Market Price": "50.69",
+   "Premium/Discount": "-0.12"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "50.75",
+   "Market Price": "50.7",
+   "Premium/Discount": "-0.06"
   }
  ]
 }

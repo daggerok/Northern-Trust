@@ -2,7 +2,7 @@
  "ticker": "TIPG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 85,
+ "totalRows": 89,
  "headers": [
   "Date",
   "NAV",
@@ -518,6 +518,30 @@
    "Date": "Dec 24 2026",
    "NAV": "94.97",
    "Market Price": "95.08",
+   "Premium/Discount": "0.12"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "95.1",
+   "Market Price": "95.22",
+   "Premium/Discount": "0.12"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "94.94",
+   "Market Price": "95.02",
+   "Premium/Discount": "0.08"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "94.77",
+   "Market Price": "95.02",
+   "Premium/Discount": "0.26"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "94.03",
+   "Market Price": "94.15",
    "Premium/Discount": "0.12"
   }
  ]

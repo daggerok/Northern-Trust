@@ -2,7 +2,7 @@
  "ticker": "TAXT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 341,
+ "totalRows": 345,
  "headers": [
   "Date",
   "NAV",
@@ -2055,6 +2055,30 @@
    "NAV": "49.81",
    "Market Price": "49.96",
    "Premium/Discount": "0.15"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "49.97",
+   "Market Price": "50.06",
+   "Premium/Discount": "0.09"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "50.11",
+   "Market Price": "50.2",
+   "Premium/Discount": "0.09"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "50.28",
+   "Market Price": "50.2",
+   "Premium/Discount": "-0.07"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "50.22",
+   "Market Price": "50.14",
+   "Premium/Discount": "-0.08"
   }
  ]
 }

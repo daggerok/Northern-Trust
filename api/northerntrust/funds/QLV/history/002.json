@@ -2,7 +2,7 @@
  "ticker": "QLV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1873,
+ "totalRows": 1877,
  "headers": [
   "Date",
   "NAV",
@@ -5247,6 +5247,30 @@
    "NAV": "80.71",
    "Market Price": "80.67",
    "Premium/Discount": "-0.04"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "80.76",
+   "Market Price": "80.76",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "80.74",
+   "Market Price": "80.75",
+   "Premium/Discount": "0.01"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "80.09",
+   "Market Price": "80.75",
+   "Premium/Discount": "0.66"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "79.55",
+   "Market Price": "79.5",
+   "Premium/Discount": "-0.06"
   }
  ]
 }
