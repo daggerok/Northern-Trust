@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T21:02:11Z",
+ "generatedAt": "2027-01-02T06:57:35Z",
  "source": {
   "provider": "Northern Trust Asset Management (US ETFs)",
   "market": "us",
@@ -125,7 +125,7 @@
     "maxDrawdown10y": -18.79,
     "vsSpy1y": -9.22,
     "vsSpy3y": -14.4,
-    "vsSpy5y": -10.92,
+    "vsSpy5y": -10.91,
     "vsSpy10y": -12.79,
     "beta1ySpy": 0.04,
     "corr1ySpy": 0.16,
